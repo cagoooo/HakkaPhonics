@@ -10,7 +10,7 @@ import type {
   QuestionType,
   WrongWordEntry,
 } from './types';
-import { BUILTIN_QUESTIONS, HAILU_QUESTIONS, SIXIAN_QUESTIONS } from './data/questions';
+import { BUILTIN_QUESTIONS } from './data/questions';
 import {
   filterByDialectAndLevel,
   parseDialectFromSearch,
@@ -96,6 +96,20 @@ export default function App() {
     () => filterByDialectAndLevel(allQuestions, dialect, levelScope),
     [allQuestions, dialect, levelScope],
   );
+
+  const dialectCounts = useMemo(() => {
+    const counts: Record<HakkaDialect, number> = {
+      sixian: 0,
+      hailu: 0,
+      dapu: 0,
+      raoping: 0,
+      zhaoan: 0,
+    };
+    for (const q of allQuestions) {
+      counts[q.dialect] = (counts[q.dialect] ?? 0) + 1;
+    }
+    return counts;
+  }, [allQuestions]);
 
   const elementaryCount = useMemo(
     () => filterByDialectAndLevel(allQuestions, dialect, 'elementary').length,
@@ -220,7 +234,7 @@ export default function App() {
                   臺灣客語字音字形訓練平台（國小・國中語文競賽）
                 </h1>
                 <p className="text-xs sm:text-sm lg:text-base text-slate-200 mt-0.5">
-                  四縣・海陸雙腔官典審訂題庫｜15 分鐘 200 題模擬・拼音鍵盤・九宮格盲寫・紙本試卷
+                  全國賽五大腔調（四縣・海陸・大埔・饒平・詔安）{allQuestions.length.toLocaleString('zh-TW')} 題官典審訂題庫｜15 分鐘模擬・拼音鍵盤・盲寫・紙本卷
                 </p>
               </div>
             </div>
@@ -271,8 +285,7 @@ export default function App() {
           <DialectLevelSwitcher
             dialect={dialect}
             levelScope={levelScope}
-            sixianTotal={SIXIAN_QUESTIONS.length + customQuestions.filter((q) => q.dialect === 'sixian').length}
-            hailuTotal={HAILU_QUESTIONS.length + customQuestions.filter((q) => q.dialect === 'hailu').length}
+            dialectCounts={dialectCounts}
             elementaryCount={elementaryCount}
             juniorCount={juniorCount}
             locked={activeTab === 'practice' && practiceBusy}

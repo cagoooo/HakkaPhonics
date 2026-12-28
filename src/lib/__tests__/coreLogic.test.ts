@@ -1,5 +1,11 @@
 import { describe, expect, it } from 'vitest';
-import { SIXIAN_QUESTIONS, HAILU_QUESTIONS } from '../../data/questions';
+import {
+  SIXIAN_QUESTIONS,
+  HAILU_QUESTIONS,
+  DAPU_QUESTIONS,
+  RAOPING_QUESTIONS,
+  ZHAOAN_QUESTIONS,
+} from '../../data/questions';
 import { gradeAnswers } from '../grading';
 import { calculateCompetitionScore, calculateSpeedQpm, TARGET_SPEED_QPM } from '../scoring';
 import { recordCorrectReview, recordWrongAttempt } from '../srs';
@@ -41,12 +47,15 @@ describe('客語平台核心計分、SRS、網址解析與 CSV 測試', () => {
     expect(book[0].status).toBe('mastered');
   });
 
-  it('支援解析與建立腔調與組別直達網址', () => {
+  it('支援解析與建立五大腔調與組別直達網址', () => {
     expect(parseDialectFromSearch('?dialect=hailu&level=junior')).toBe('hailu');
+    expect(parseDialectFromSearch('?dialect=dapu')).toBe('dapu');
+    expect(parseDialectFromSearch('?dialect=raoping')).toBe('raoping');
+    expect(parseDialectFromSearch('?dialect=zhaoan&level=elementary')).toBe('zhaoan');
     expect(parseLevelFromSearch('?dialect=hailu&level=junior')).toBe('junior');
     expect(parseDialectFromSearch('?dialect=unknown')).toBeNull();
-    expect(buildScopeShareUrl('https://cagoooo.github.io/HakkaPhonics/', 'hailu', 'junior')).toBe(
-      'https://cagoooo.github.io/HakkaPhonics/?dialect=hailu&level=junior',
+    expect(buildScopeShareUrl('https://cagoooo.github.io/HakkaPhonics/', 'zhaoan', 'junior')).toBe(
+      'https://cagoooo.github.io/HakkaPhonics/?dialect=zhaoan&level=junior',
     );
   });
 
@@ -58,13 +67,24 @@ describe('客語平台核心計分、SRS、網址解析與 CSV 測試', () => {
     expect(firstVisit()).toBe(true);
   });
 
-  it('CSV 匯出與再匯入完整往返無漏欄', () => {
-    const sample = [SIXIAN_QUESTIONS[0], HAILU_QUESTIONS[100]];
+  it('CSV 匯出與再匯入五大腔調完整往返無漏欄', () => {
+    const sample = [
+      SIXIAN_QUESTIONS[0],
+      HAILU_QUESTIONS[100],
+      DAPU_QUESTIONS[0],
+      RAOPING_QUESTIONS[0],
+      ZHAOAN_QUESTIONS[0],
+    ];
     const csv = exportQuestionsToCsv(sample);
     const parsed = parseCsvToQuestions(csv, 'sixian');
     expect(parsed.errors).toEqual([]);
-    expect(parsed.questions).toHaveLength(2);
-    expect(parsed.questions[0].word).toBe(sample[0].word);
-    expect(parsed.questions[1].dialect).toBe('hailu');
+    expect(parsed.questions).toHaveLength(5);
+    expect(parsed.questions.map((q) => q.dialect)).toEqual([
+      'sixian',
+      'hailu',
+      'dapu',
+      'raoping',
+      'zhaoan',
+    ]);
   });
 });

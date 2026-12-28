@@ -36,7 +36,7 @@ export function SiteFooter({ onNavigate, totalQuestions }: SiteFooterProps) {
                 臺灣客語字音字形訓練平台（國小・國中語文競賽）
               </strong>
               <span className="block text-sm text-slate-700 mt-1 leading-relaxed">
-                專為全國語文競賽臺灣客語字音字形選手與指導老師打造，內建四縣・海陸雙腔 {totalQuestions} 題審訂題庫與官典真人發音
+                專為全國語文競賽臺灣客語字音字形選手與指導老師打造，內建四縣・海陸・大埔・饒平・詔安五大腔調 {totalQuestions.toLocaleString('zh-TW')} 題審訂題庫與官典真人發音
               </span>
             </div>
           </div>
@@ -59,8 +59,8 @@ export function SiteFooter({ onNavigate, totalQuestions }: SiteFooterProps) {
                 ⌨️
               </span>
               <div className="text-sm">
-                <strong className="block text-[#1b3b5a]">雙腔動態拼音鍵盤＋九宮格盲寫</strong>
-                <span className="text-slate-600 text-xs">四縣 6 調與海陸 7 調專屬調型鍵盤，加上無選項手寫自評</span>
+                <strong className="block text-[#1b3b5a]">五大腔調動態拼音鍵盤＋九宮格盲寫</strong>
+                <span className="text-slate-600 text-xs">自動切換各腔合法聲母、韻母與調型（含 +、ˆ、bb、ee、oo），加上無選項手寫自評</span>
               </div>
             </li>
             <li className="flex items-start gap-2.5">

@@ -47,7 +47,7 @@ export const LEVEL_OPTIONS: LevelMeta[] = [
 ];
 
 export function isHakkaDialect(v: string | null | undefined): v is HakkaDialect {
-  return v === 'sixian' || v === 'hailu';
+  return v === 'sixian' || v === 'hailu' || v === 'dapu' || v === 'raoping' || v === 'zhaoan';
 }
 
 export function isLevelScope(v: string | null | undefined): v is LevelScope {

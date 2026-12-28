@@ -3,10 +3,25 @@ import { filterByDialectAndLevel } from '../lib/dialectLevel';
 import { pickWeighted } from '../lib/srs';
 import { SIXIAN_QUESTIONS } from './sixianQuestions';
 import { HAILU_QUESTIONS } from './hailuQuestions';
+import { DAPU_QUESTIONS } from './dapuQuestions';
+import { RAOPING_QUESTIONS } from './raopingQuestions';
+import { ZHAOAN_QUESTIONS } from './zhaoanQuestions';
 
-export { SIXIAN_QUESTIONS, HAILU_QUESTIONS };
+export {
+  SIXIAN_QUESTIONS,
+  HAILU_QUESTIONS,
+  DAPU_QUESTIONS,
+  RAOPING_QUESTIONS,
+  ZHAOAN_QUESTIONS,
+};
 
-export const BUILTIN_QUESTIONS: Question[] = [...SIXIAN_QUESTIONS, ...HAILU_QUESTIONS];
+export const BUILTIN_QUESTIONS: Question[] = [
+  ...SIXIAN_QUESTIONS,
+  ...HAILU_QUESTIONS,
+  ...DAPU_QUESTIONS,
+  ...RAOPING_QUESTIONS,
+  ...ZHAOAN_QUESTIONS,
+];
 export const SOUND_QUESTIONS: Question[] = BUILTIN_QUESTIONS.filter((q) => q.type === 'sound');
 export const SHAPE_QUESTIONS: Question[] = BUILTIN_QUESTIONS.filter((q) => q.type === 'shape');
 

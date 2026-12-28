@@ -37,7 +37,7 @@ export function ResourcesTab() {
           <div>
             <h2 className="text-lg font-extrabold">📚 全國語文競賽・臺灣客語字音字形資源總庫</h2>
             <p className="text-xs text-slate-200 mt-1">
-              彙整教育部《臺灣客語辭典》、拼音方案手冊、四縣／海陸 1500 建議詞彙檢索、評審扣分地雷與 8 週備賽計畫
+              彙整教育部《臺灣客語辭典》、拼音方案手冊、五大腔調 1500 建議詞彙檢索、評審扣分地雷與 8 週備賽計畫
             </p>
           </div>
           <form onSubmit={openDict} className="flex gap-2 w-full md:w-auto md:min-w-[420px] lg:min-w-[500px]">
@@ -132,7 +132,7 @@ export function ResourcesTab() {
       {sub === 'sites' && (
         <div className="space-y-4">
           <div className="p-4 rounded-2xl bg-[#eaf5ef] border border-[#b7e4c7] text-xs sm:text-sm text-[#1b4332]">
-            💡 <strong>金牌混合培訓心法</strong>：平時用本站刷雙腔 800 題、拼音鍵盤、九宮格盲寫與官典真人發音，再搭配下面整理的 1500 建議詞彙與各縣市歷屆原卷 PDF，線上練速度、紙本練手感！
+            💡 <strong>金牌混合培訓心法</strong>：平時用本站刷五大腔調 2,000 題、動態拼音鍵盤、九宮格盲寫與官典真人發音，再搭配下面整理的 1500 建議詞彙與各縣市歷屆原卷 PDF，線上練速度、紙本練手感！
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4 lg:gap-5">
             {PRACTICE_SITES.map((site) => (

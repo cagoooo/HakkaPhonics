@@ -1261,5 +1261,1865 @@ export const TONE_TWIN_PAIRS: ToneTwinPair[] = [
       "gamˊ"
     ],
     "memoryTip": "「監」在「監人食」讀 gamˋ（陰平 53・調號 ˋ），在「監察」讀 gamˇ（陰去 11・調號 ˇ），留意語境與調型差別"
+  },
+  {
+    "id": "TTD01",
+    "dialect": "dapu",
+    "level": "elementary",
+    "char": "種",
+    "a": {
+      "phrase": "哪種",
+      "targetIndex": 1,
+      "answer": "zhungˆ",
+      "meaning": "哪一種",
+      "wordPinyin": "neˋ zhungˆ",
+      "audioId": "hk0000009030-1-3",
+      "moeSerial": "11206"
+    },
+    "b": {
+      "phrase": "種崩崗",
+      "targetIndex": 0,
+      "answer": "zhungˋ",
+      "meaning": "跳崖自殺",
+      "wordPinyin": "zhungˋ ben+ gong+",
+      "audioId": "hk0000015178-1-3",
+      "moeSerial": "15441"
+    },
+    "choices": [
+      "zhungˆ",
+      "zhungˋ",
+      "zhung+",
+      "zhungˇ"
+    ],
+    "memoryTip": "「種」在「哪種」讀 zhungˆ（上聲 31・調號 ˆ），在「種崩崗」讀 zhungˋ（去聲 53・調號 ˋ），留意語境與調型差別"
+  },
+  {
+    "id": "TTD02",
+    "dialect": "dapu",
+    "level": "elementary",
+    "char": "溜",
+    "a": {
+      "phrase": "生溜苔",
+      "targetIndex": 1,
+      "answer": "liu+",
+      "meaning": "長出青苔來",
+      "wordPinyin": "sang+ liu+ toiˇ",
+      "audioId": "hk0000011212-1-3",
+      "moeSerial": "12688"
+    },
+    "b": {
+      "phrase": "流流溜溜",
+      "targetIndex": 2,
+      "answer": "liuˋ",
+      "meaning": "形容人遊手好閒，到處閒晃的樣子",
+      "wordPinyin": "liuˇ liuˇ liuˋ liuˋ",
+      "audioId": "hk0000007795-1-3",
+      "moeSerial": "10347"
+    },
+    "choices": [
+      "liu+",
+      "liuˋ",
+      "liuˇ",
+      "liuˆ"
+    ],
+    "memoryTip": "「溜」在「生溜苔」讀 liu+（陰平 33・調號 +），在「流流溜溜」讀 liuˋ（去聲 53・調號 ˋ），留意語境與調型差別"
+  },
+  {
+    "id": "TTD03",
+    "dialect": "dapu",
+    "level": "elementary",
+    "char": "當",
+    "a": {
+      "phrase": "一甲當",
+      "targetIndex": 2,
+      "answer": "dong+",
+      "meaning": "相當於一甲",
+      "wordPinyin": "rhidˆ gabˆ dong+",
+      "audioId": "hk0000005831-1-3",
+      "moeSerial": "8985"
+    },
+    "b": {
+      "phrase": "上當",
+      "targetIndex": 1,
+      "answer": "dongˋ",
+      "meaning": "吃虧、被人欺騙",
+      "wordPinyin": "shongˋ dongˋ",
+      "audioId": "hk0000012041-1-3",
+      "moeSerial": "13261"
+    },
+    "choices": [
+      "dong+",
+      "dongˋ",
+      "dongˊ",
+      "dongˇ"
+    ],
+    "memoryTip": "「當」在「一甲當」讀 dong+（陰平 33・調號 +），在「上當」讀 dongˋ（去聲 53・調號 ˋ），留意語境與調型差別"
+  },
+  {
+    "id": "TTD04",
+    "dialect": "dapu",
+    "level": "elementary",
+    "char": "陷",
+    "a": {
+      "phrase": "淪陷",
+      "targetIndex": 1,
+      "answer": "hamˆ",
+      "meaning": "國土落入敵手",
+      "wordPinyin": "lunˇ hamˆ",
+      "audioId": "hk0000008113-1-3",
+      "moeSerial": "10559"
+    },
+    "b": {
+      "phrase": "陷害",
+      "targetIndex": 0,
+      "answer": "hamˋ",
+      "meaning": "算計他人，使其受害",
+      "wordPinyin": "hamˋ hoiˋ",
+      "audioId": "hk0000004948-1-3",
+      "moeSerial": "8351"
+    },
+    "choices": [
+      "hamˆ",
+      "hamˋ",
+      "hamˇ",
+      "hamˊ"
+    ],
+    "memoryTip": "「陷」在「淪陷」讀 hamˆ（上聲 31・調號 ˆ），在「陷害」讀 hamˋ（去聲 53・調號 ˋ），留意語境與調型差別"
+  },
+  {
+    "id": "TTD05",
+    "dialect": "dapu",
+    "level": "elementary",
+    "char": "擂",
+    "a": {
+      "phrase": "擂墨",
+      "targetIndex": 0,
+      "answer": "luiˇ",
+      "meaning": "將墨條研磨成墨汁",
+      "wordPinyin": "luiˇ medˋ",
+      "audioId": "hk0000008097-1-3",
+      "moeSerial": "10545"
+    },
+    "b": {
+      "phrase": "頭擂擂",
+      "targetIndex": 1,
+      "answer": "luiˆ",
+      "meaning": "低頭著",
+      "wordPinyin": "teuˇ luiˆ luiˆ",
+      "audioId": "hk0000012681-1-3",
+      "moeSerial": "13647"
+    },
+    "choices": [
+      "luiˇ",
+      "luiˆ",
+      "luiˋ",
+      "lui+"
+    ],
+    "memoryTip": "「擂」在「擂墨」讀 luiˇ（陽平 113・調號 ˇ），在「頭擂擂」讀 luiˆ（上聲 31・調號 ˆ），留意語境與調型差別"
+  },
+  {
+    "id": "TTD06",
+    "dialect": "dapu",
+    "level": "elementary",
+    "char": "掣",
+    "a": {
+      "phrase": "走毋掣",
+      "targetIndex": 2,
+      "answer": "chedˆ",
+      "meaning": "1.走避不及",
+      "wordPinyin": "zeuˆ mˇ chedˆ",
+      "audioId": "hk0000014420-1-3",
+      "moeSerial": "14904"
+    },
+    "b": {
+      "phrase": "掣市",
+      "targetIndex": 0,
+      "answer": "chedˋ",
+      "meaning": "暢銷",
+      "wordPinyin": "chedˋ shiˋ",
+      "audioId": "hk0000000878-1-3",
+      "moeSerial": "5536"
+    },
+    "choices": [
+      "chedˆ",
+      "chedˋ",
+      "cedˆ",
+      "cedˋ"
+    ],
+    "memoryTip": "「掣」在「走毋掣」讀 chedˆ（陰入 21・入聲調號 ˆ），在「掣市」讀 chedˋ（陽入 54・入聲調號 ˋ），留意語境與調型差別"
+  },
+  {
+    "id": "TTD07",
+    "dialect": "dapu",
+    "level": "elementary",
+    "char": "漂",
+    "a": {
+      "phrase": "漂泊",
+      "targetIndex": 0,
+      "answer": "piau+",
+      "meaning": "比喻生活不固定，居無定所",
+      "wordPinyin": "piau+ pogˆ",
+      "audioId": "hk0000010105-1-3",
+      "moeSerial": "11939"
+    },
+    "b": {
+      "phrase": "漂白",
+      "targetIndex": 0,
+      "answer": "piauˋ",
+      "meaning": "以藥劑浸洗布、紙等纖維品，使其變白或去漬",
+      "wordPinyin": "piauˋ pagˋ",
+      "audioId": "hk0000010117-1-3",
+      "moeSerial": "11948"
+    },
+    "choices": [
+      "piau+",
+      "piauˋ",
+      "piauˊ",
+      "piauˇ"
+    ],
+    "memoryTip": "「漂」在「漂泊」讀 piau+（陰平 33・調號 +），在「漂白」讀 piauˋ（去聲 53・調號 ˋ），留意語境與調型差別"
+  },
+  {
+    "id": "TTD08",
+    "dialect": "dapu",
+    "level": "elementary",
+    "char": "橫",
+    "a": {
+      "phrase": "丟籬橫壁",
+      "targetIndex": 2,
+      "answer": "vangˋ",
+      "meaning": "形容物品胡亂放置，沒有收拾",
+      "wordPinyin": "diu+ liˇ vangˋ biagˆ",
+      "audioId": "hk0000002306-1-3",
+      "moeSerial": "6552"
+    },
+    "b": {
+      "phrase": "坐上橫桌",
+      "targetIndex": 2,
+      "answer": "vangˇ",
+      "meaning": "坐大位",
+      "wordPinyin": "co+ shong+ vangˇ zogˆ",
+      "audioId": "hk0000001296-1-3",
+      "moeSerial": "5843"
+    },
+    "choices": [
+      "vangˋ",
+      "vangˇ",
+      "vangˆ",
+      "vangˊ"
+    ],
+    "memoryTip": "「橫」在「丟籬橫壁」讀 vangˋ（去聲 53・調號 ˋ），在「坐上橫桌」讀 vangˇ（陽平 113・調號 ˇ），留意語境與調型差別"
+  },
+  {
+    "id": "TTD09",
+    "dialect": "dapu",
+    "level": "elementary",
+    "char": "筍",
+    "a": {
+      "phrase": "必筍",
+      "targetIndex": 1,
+      "answer": "sunˆ",
+      "meaning": "發芽、長出芽筍",
+      "wordPinyin": "bidˆ sunˆ",
+      "audioId": "hk0000000479-1-3",
+      "moeSerial": "5275"
+    },
+    "b": {
+      "phrase": "茭白筍",
+      "targetIndex": 2,
+      "answer": "sunˋ",
+      "meaning": "即「茭白筍」",
+      "wordPinyin": "ka+ beˋ sunˋ",
+      "audioId": "hk0000003587-2-3-1",
+      "moeSerial": "15940"
+    },
+    "choices": [
+      "sunˆ",
+      "sunˋ",
+      "sunˊ",
+      "sunˇ"
+    ],
+    "memoryTip": "「筍」在「必筍」讀 sunˆ（上聲 31・調號 ˆ），在「茭白筍」讀 sunˋ（去聲 53・調號 ˋ），留意語境與調型差別"
+  },
+  {
+    "id": "TTD10",
+    "dialect": "dapu",
+    "level": "elementary",
+    "char": "重",
+    "a": {
+      "phrase": "抬重",
+      "targetIndex": 1,
+      "answer": "chung+",
+      "meaning": "合眾人之力，把棺柩抬起來",
+      "wordPinyin": "toiˇ chung+",
+      "audioId": "hk0000013107-1-3",
+      "moeSerial": "13930"
+    },
+    "b": {
+      "phrase": "重新",
+      "targetIndex": 0,
+      "answer": "chungˇ",
+      "meaning": "從頭開始，再一次",
+      "wordPinyin": "chungˇ sin+",
+      "audioId": "hk0000001280-1-3",
+      "moeSerial": "5835"
+    },
+    "choices": [
+      "chung+",
+      "chungˇ",
+      "chungˆ",
+      "chungˊ"
+    ],
+    "memoryTip": "「重」在「抬重」讀 chung+（陰平 33・調號 +），在「重新」讀 chungˇ（陽平 113・調號 ˇ），留意語境與調型差別"
+  },
+  {
+    "id": "TTD11",
+    "dialect": "dapu",
+    "level": "junior",
+    "char": "相",
+    "a": {
+      "phrase": "樣相",
+      "targetIndex": 1,
+      "answer": "siongˋ",
+      "meaning": "（貶）樣子、嘴臉",
+      "wordPinyin": "rhongˋ siongˋ",
+      "audioId": "hk0000006193-1-3",
+      "moeSerial": "9246"
+    },
+    "b": {
+      "phrase": "供求相應",
+      "targetIndex": 2,
+      "answer": "siong+",
+      "meaning": "供應和需求相互符合",
+      "wordPinyin": "giung+ kiuˇ siong+ rhinˋ",
+      "audioId": "hk0000004269-1-3",
+      "moeSerial": "7917"
+    },
+    "choices": [
+      "siongˋ",
+      "siong+",
+      "siongˇ",
+      "siongˊ"
+    ],
+    "memoryTip": "「相」在「樣相」讀 siongˋ（去聲 53・調號 ˋ），在「供求相應」讀 siong+（陰平 33・調號 +），留意語境與調型差別"
+  },
+  {
+    "id": "TTD12",
+    "dialect": "dapu",
+    "level": "junior",
+    "char": "項",
+    "a": {
+      "phrase": "事項",
+      "targetIndex": 1,
+      "answer": "hongˋ",
+      "meaning": "事情的項目",
+      "wordPinyin": "siiˋ hongˋ",
+      "audioId": "hk0000011621-1-3",
+      "moeSerial": "12965"
+    },
+    "b": {
+      "phrase": "嘴項",
+      "targetIndex": 1,
+      "answer": "hong+",
+      "meaning": "嘴巴裡",
+      "wordPinyin": "zhoiˋ hong+",
+      "audioId": "hk0000014790-1-3",
+      "moeSerial": "15180"
+    },
+    "choices": [
+      "hongˋ",
+      "hong+",
+      "hongˆ",
+      "hongˊ"
+    ],
+    "memoryTip": "「項」在「事項」讀 hongˋ（去聲 53・調號 ˋ），在「嘴項」讀 hong+（陰平 33・調號 +），留意語境與調型差別"
+  },
+  {
+    "id": "TTD13",
+    "dialect": "dapu",
+    "level": "junior",
+    "char": "待",
+    "a": {
+      "phrase": "優待",
+      "targetIndex": 1,
+      "answer": "taiˋ",
+      "meaning": "給予豐厚的對待",
+      "wordPinyin": "rhiuˇ taiˋ",
+      "audioId": "hk0000006265-1-3",
+      "moeSerial": "9301"
+    },
+    "b": {
+      "phrase": "待人接物",
+      "targetIndex": 0,
+      "answer": "taiˆ",
+      "meaning": "處理人際關係與事務",
+      "wordPinyin": "taiˆ nginˇ ziabˆ vudˋ",
+      "audioId": "hk0000012556-1-3",
+      "moeSerial": "13564"
+    },
+    "choices": [
+      "taiˋ",
+      "taiˆ",
+      "taiˇ",
+      "taiˊ"
+    ],
+    "memoryTip": "「待」在「優待」讀 taiˋ（去聲 53・調號 ˋ），在「待人接物」讀 taiˆ（上聲 31・調號 ˆ），留意語境與調型差別"
+  },
+  {
+    "id": "TTD14",
+    "dialect": "dapu",
+    "level": "junior",
+    "char": "壞",
+    "a": {
+      "phrase": "壞手壞腳",
+      "targetIndex": 0,
+      "answer": "faiˆ",
+      "meaning": "1.手腳有殘疾",
+      "wordPinyin": "faiˆ shiuˆ faiˆ giogˆ",
+      "audioId": "hk0000002764-1-3",
+      "moeSerial": "6884"
+    },
+    "b": {
+      "phrase": "帶壞帶樣",
+      "targetIndex": 1,
+      "answer": "faiˋ",
+      "meaning": "帶頭做壞事、壞榜樣",
+      "wordPinyin": "daiˋ faiˋ daiˋ rhongˋ",
+      "audioId": "hk0000001988-1-3",
+      "moeSerial": "6331"
+    },
+    "choices": [
+      "faiˆ",
+      "faiˋ",
+      "faiˊ",
+      "faiˇ"
+    ],
+    "memoryTip": "「壞」在「壞手壞腳」讀 faiˆ（上聲 31・調號 ˆ），在「帶壞帶樣」讀 faiˋ（去聲 53・調號 ˋ），留意語境與調型差別"
+  },
+  {
+    "id": "TTD15",
+    "dialect": "dapu",
+    "level": "junior",
+    "char": "兩",
+    "a": {
+      "phrase": "三番兩次",
+      "targetIndex": 2,
+      "answer": "liongˆ",
+      "meaning": "再三、一次又一次",
+      "wordPinyin": "sam+ fan+ liongˆ ciiˋ",
+      "audioId": "hk0000011056-1-3",
+      "moeSerial": "12594"
+    },
+    "b": {
+      "phrase": "斤兩",
+      "targetIndex": 1,
+      "answer": "liong+",
+      "meaning": "1.指重量",
+      "wordPinyin": "gin+ liong+",
+      "audioId": "hk0000004100-1-3",
+      "moeSerial": "7803"
+    },
+    "choices": [
+      "liongˆ",
+      "liong+",
+      "liongˇ",
+      "liongˊ"
+    ],
+    "memoryTip": "「兩」在「三番兩次」讀 liongˆ（上聲 31・調號 ˆ），在「斤兩」讀 liong+（陰平 33・調號 +），留意語境與調型差別"
+  },
+  {
+    "id": "TTD16",
+    "dialect": "dapu",
+    "level": "junior",
+    "char": "動",
+    "a": {
+      "phrase": "動機",
+      "targetIndex": 0,
+      "answer": "tungˋ",
+      "meaning": "一開始引發人從事某種行為的力量和念頭",
+      "wordPinyin": "tungˋ gi+",
+      "audioId": "hk0000013345-1-3",
+      "moeSerial": "14093"
+    },
+    "b": {
+      "phrase": "動啊著",
+      "targetIndex": 0,
+      "answer": "tung+",
+      "meaning": "動輒、動不動",
+      "wordPinyin": "tung+ a+ doˆ",
+      "audioId": "hk0000013302-1-3",
+      "moeSerial": "14066"
+    },
+    "choices": [
+      "tungˋ",
+      "tung+",
+      "tungˆ",
+      "tungˇ"
+    ],
+    "memoryTip": "「動」在「動機」讀 tungˋ（去聲 53・調號 ˋ），在「動啊著」讀 tung+（陰平 33・調號 +），留意語境與調型差別"
+  },
+  {
+    "id": "TTD17",
+    "dialect": "dapu",
+    "level": "junior",
+    "char": "難",
+    "a": {
+      "phrase": "好人難做",
+      "targetIndex": 2,
+      "answer": "nanˇ",
+      "meaning": "好意幫助他人而受牽累時感嘆的話",
+      "wordPinyin": "hoˆ nginˇ nanˇ zoˋ",
+      "audioId": "hk0000005509-1-3",
+      "moeSerial": "8740"
+    },
+    "b": {
+      "phrase": "劫難",
+      "targetIndex": 1,
+      "answer": "nanˋ",
+      "meaning": "命中註定的災難",
+      "wordPinyin": "giabˆ nanˋ",
+      "audioId": "hk0000003787-1-3",
+      "moeSerial": "7578"
+    },
+    "choices": [
+      "nanˇ",
+      "nanˋ",
+      "nan+",
+      "nanˊ"
+    ],
+    "memoryTip": "「難」在「好人難做」讀 nanˇ（陽平 113・調號 ˇ），在「劫難」讀 nanˋ（去聲 53・調號 ˋ），留意語境與調型差別"
+  },
+  {
+    "id": "TTD18",
+    "dialect": "dapu",
+    "level": "junior",
+    "char": "糾",
+    "a": {
+      "phrase": "糾正",
+      "targetIndex": 0,
+      "answer": "giuˋ",
+      "meaning": "改正、矯正",
+      "wordPinyin": "giuˋ zhinˋ",
+      "audioId": "hk0000004216-1-3",
+      "moeSerial": "7880"
+    },
+    "b": {
+      "phrase": "酸糾糾",
+      "targetIndex": 1,
+      "answer": "giuˇ",
+      "meaning": "很酸的樣子",
+      "wordPinyin": "son+ giuˇ giuˇ",
+      "audioId": "hk0000011952-2-3-1",
+      "moeSerial": "16482"
+    },
+    "choices": [
+      "giuˋ",
+      "giuˇ",
+      "giuˊ",
+      "giuˆ"
+    ],
+    "memoryTip": "「糾」在「糾正」讀 giuˋ（去聲 53・調號 ˋ），在「酸糾糾」讀 giuˇ（陽平 113・調號 ˇ），留意語境與調型差別"
+  },
+  {
+    "id": "TTD19",
+    "dialect": "dapu",
+    "level": "junior",
+    "char": "沉",
+    "a": {
+      "phrase": "沉撇",
+      "targetIndex": 0,
+      "answer": "chimˇ",
+      "meaning": "沉沒",
+      "wordPinyin": "chimˇ pedˆ",
+      "audioId": "hk0000001241-2-3-1",
+      "moeSerial": "15796"
+    },
+    "b": {
+      "phrase": "頭沉沉",
+      "targetIndex": 1,
+      "answer": "chimˋ",
+      "meaning": "低著頭若有所思或專注於某事的樣子",
+      "wordPinyin": "teuˇ chimˋ chimˋ",
+      "audioId": "hk0000012674-1-3",
+      "moeSerial": "13643"
+    },
+    "choices": [
+      "chimˇ",
+      "chimˋ",
+      "chim+",
+      "chimˆ"
+    ],
+    "memoryTip": "「沉」在「沉撇」讀 chimˇ（陽平 113・調號 ˇ），在「頭沉沉」讀 chimˋ（去聲 53・調號 ˋ），留意語境與調型差別"
+  },
+  {
+    "id": "TTD20",
+    "dialect": "dapu",
+    "level": "junior",
+    "char": "昏",
+    "a": {
+      "phrase": "昏迷",
+      "targetIndex": 0,
+      "answer": "fun+",
+      "meaning": "喪失知覺、意識",
+      "wordPinyin": "fun+ miˇ",
+      "audioId": "hk0000003270-1-3",
+      "moeSerial": "7214"
+    },
+    "b": {
+      "phrase": "頭昏",
+      "targetIndex": 1,
+      "answer": "funˇ",
+      "meaning": "頭腦昏眩",
+      "wordPinyin": "teuˇ funˇ",
+      "audioId": "hk0000012653-1-3",
+      "moeSerial": "13637"
+    },
+    "choices": [
+      "fun+",
+      "funˇ",
+      "funˋ",
+      "funˆ"
+    ],
+    "memoryTip": "「昏」在「昏迷」讀 fun+（陰平 33・調號 +），在「頭昏」讀 funˇ（陽平 113・調號 ˇ），留意語境與調型差別"
+  },
+  {
+    "id": "TTR01",
+    "dialect": "raoping",
+    "level": "elementary",
+    "char": "量",
+    "a": {
+      "phrase": "商量",
+      "targetIndex": 1,
+      "answer": "liong",
+      "meaning": "互相討論，交換意見",
+      "wordPinyin": "shongˇ liong",
+      "audioId": "hk0000012006-1-4",
+      "moeSerial": "13614"
+    },
+    "b": {
+      "phrase": "估量",
+      "targetIndex": 1,
+      "answer": "liongˊ",
+      "meaning": "估計、推算",
+      "wordPinyin": "guˇ liongˊ",
+      "audioId": "hk0000004586-1-4",
+      "moeSerial": "8292"
+    },
+    "choices": [
+      "liong",
+      "liongˊ",
+      "liongˋ",
+      "liongˇ"
+    ],
+    "memoryTip": "「量」在「商量」讀 liong（陽平 55・無調號），在「估量」讀 liongˊ（去聲 24・調號 ˊ），留意語境與調型差別"
+  },
+  {
+    "id": "TTR02",
+    "dialect": "raoping",
+    "level": "elementary",
+    "char": "姪",
+    "a": {
+      "phrase": "姪仔",
+      "targetIndex": 0,
+      "answer": "chid",
+      "meaning": "稱謂",
+      "wordPinyin": "chid erˋ",
+      "audioId": "hk0000001212-1-4",
+      "moeSerial": "5858"
+    },
+    "b": {
+      "phrase": "若姪仔",
+      "targetIndex": 1,
+      "answer": "chidˋ",
+      "meaning": "你的姪子",
+      "wordPinyin": "ngia chidˋ erˋ",
+      "audioId": "hk0000009310-1-4",
+      "moeSerial": "11699"
+    },
+    "choices": [
+      "chid",
+      "chidˋ",
+      "cid",
+      "cidˋ"
+    ],
+    "memoryTip": "「姪」在「姪仔」讀 chid（陽入 5・入聲無調號），在「若姪仔」讀 chidˋ（陰入 2・入聲調號 ˋ），留意語境與調型差別"
+  },
+  {
+    "id": "TTR03",
+    "dialect": "raoping",
+    "level": "elementary",
+    "char": "償",
+    "a": {
+      "phrase": "償還",
+      "targetIndex": 0,
+      "answer": "shong",
+      "meaning": "清償、歸還",
+      "wordPinyin": "shong van",
+      "audioId": "hk0000012036-1-4",
+      "moeSerial": "13638"
+    },
+    "b": {
+      "phrase": "補償",
+      "targetIndex": 1,
+      "answer": "shongˋ",
+      "meaning": "彌補、償還損失或不足數",
+      "wordPinyin": "buˋ shongˋ",
+      "audioId": "hk0000000694-1-4",
+      "moeSerial": "5488"
+    },
+    "choices": [
+      "shong",
+      "shongˋ",
+      "shongˇ",
+      "shongˊ"
+    ],
+    "memoryTip": "「償」在「償還」讀 shong（陽平 55・無調號），在「補償」讀 shongˋ（上聲 53・調號 ˋ），留意語境與調型差別"
+  },
+  {
+    "id": "TTR04",
+    "dialect": "raoping",
+    "level": "elementary",
+    "char": "丈",
+    "a": {
+      "phrase": "姑丈公",
+      "targetIndex": 1,
+      "answer": "chongˇ",
+      "meaning": "1.稱呼姑丈的父親",
+      "wordPinyin": "guˇ chongˇ gungˇ",
+      "audioId": "hk0000004602-1-4",
+      "moeSerial": "8305"
+    },
+    "b": {
+      "phrase": "大丈夫",
+      "targetIndex": 1,
+      "answer": "chongˊ",
+      "meaning": "勇敢剛毅、有志氣的男子",
+      "wordPinyin": "taiˊ chongˊ fuˇ",
+      "audioId": "hk0000012487-1-4",
+      "moeSerial": "13921"
+    },
+    "choices": [
+      "chongˇ",
+      "chongˊ",
+      "chongˋ",
+      "chong"
+    ],
+    "memoryTip": "「丈」在「姑丈公」讀 chongˇ（陰平 11・調號 ˇ），在「大丈夫」讀 chongˊ（去聲 24・調號 ˊ），留意語境與調型差別"
+  },
+  {
+    "id": "TTR05",
+    "dialect": "raoping",
+    "level": "elementary",
+    "char": "出",
+    "a": {
+      "phrase": "出出入入",
+      "targetIndex": 0,
+      "answer": "chudˋ",
+      "meaning": "1.人或物進出頻繁的樣子",
+      "wordPinyin": "chudˋ chudˋ ngib ngib",
+      "audioId": "hk0000001711-1-4",
+      "moeSerial": "6228"
+    },
+    "b": {
+      "phrase": "走出來",
+      "targetIndex": 1,
+      "answer": "chud",
+      "meaning": "1.東西跑出來",
+      "wordPinyin": "zeuˋ chud loi",
+      "audioId": "hk0000014415-1-4",
+      "moeSerial": "15338"
+    },
+    "choices": [
+      "chudˋ",
+      "chud",
+      "chugˋ",
+      "chug"
+    ],
+    "memoryTip": "「出」在「出出入入」讀 chudˋ（陰入 2・入聲調號 ˋ），在「走出來」讀 chud（陽入 5・入聲無調號），留意語境與調型差別"
+  },
+  {
+    "id": "TTR06",
+    "dialect": "raoping",
+    "level": "elementary",
+    "char": "韶",
+    "a": {
+      "phrase": "韶早",
+      "targetIndex": 0,
+      "answer": "shau",
+      "meaning": "明天",
+      "wordPinyin": "shau zoˋ",
+      "audioId": "hk0000011426-1-4",
+      "moeSerial": "13194"
+    },
+    "b": {
+      "phrase": "韶清早",
+      "targetIndex": 0,
+      "answer": "shauˊ",
+      "meaning": "明天",
+      "wordPinyin": "shauˊ cinˇ zoˋ",
+      "audioId": "hk0000011426-2-4-1",
+      "moeSerial": "16581"
+    },
+    "choices": [
+      "shau",
+      "shauˊ",
+      "shauˋ",
+      "shauˇ"
+    ],
+    "memoryTip": "「韶」在「韶早」讀 shau（陽平 55・無調號），在「韶清早」讀 shauˊ（去聲 24・調號 ˊ），留意語境與調型差別"
+  },
+  {
+    "id": "TTR07",
+    "dialect": "raoping",
+    "level": "elementary",
+    "char": "葵",
+    "a": {
+      "phrase": "向日葵",
+      "targetIndex": 2,
+      "answer": "kuiˊ",
+      "meaning": "植物名",
+      "wordPinyin": "hiongˋ ngidˋ kuiˊ",
+      "audioId": "hk0000005402-1-4",
+      "moeSerial": "8867"
+    },
+    "b": {
+      "phrase": "蒲葵",
+      "targetIndex": 1,
+      "answer": "kui",
+      "meaning": "植物名",
+      "wordPinyin": "pu kui",
+      "audioId": "hk0000010442-1-4",
+      "moeSerial": "12483"
+    },
+    "choices": [
+      "kuiˊ",
+      "kui",
+      "kuiˋ",
+      "kuiˇ"
+    ],
+    "memoryTip": "「葵」在「向日葵」讀 kuiˊ（去聲 24・調號 ˊ），在「蒲葵」讀 kui（陽平 55・無調號），留意語境與調型差別"
+  },
+  {
+    "id": "TTR08",
+    "dialect": "raoping",
+    "level": "elementary",
+    "char": "杞",
+    "a": {
+      "phrase": "杞人憂天",
+      "targetIndex": 0,
+      "answer": "kiˋ",
+      "meaning": "比喻不必要的憂慮",
+      "wordPinyin": "kiˋ ngin rhiuˇ tienˇ",
+      "audioId": "hk0000003706-1-4",
+      "moeSerial": "7653"
+    },
+    "b": {
+      "phrase": "樹杞林",
+      "targetIndex": 1,
+      "answer": "ki",
+      "meaning": "地名",
+      "wordPinyin": "shuˊ ki na",
+      "audioId": "hk0000012231-1-4",
+      "moeSerial": "13758"
+    },
+    "choices": [
+      "kiˋ",
+      "ki",
+      "kiˇ",
+      "kiˊ"
+    ],
+    "memoryTip": "「杞」在「杞人憂天」讀 kiˋ（上聲 53・調號 ˋ），在「樹杞林」讀 ki（陽平 55・無調號），留意語境與調型差別"
+  },
+  {
+    "id": "TTR09",
+    "dialect": "raoping",
+    "level": "elementary",
+    "char": "父",
+    "a": {
+      "phrase": "岳父",
+      "targetIndex": 1,
+      "answer": "fuˊ",
+      "meaning": "稱謂",
+      "wordPinyin": "ngog fuˊ",
+      "audioId": "hk0000009721-1-4",
+      "moeSerial": "11969"
+    },
+    "b": {
+      "phrase": "義父爺",
+      "targetIndex": 1,
+      "answer": "fuˋ",
+      "meaning": "稱謂",
+      "wordPinyin": "ngiˊ fuˋ rhia",
+      "audioId": "hk0000009299-1-4",
+      "moeSerial": "11690"
+    },
+    "choices": [
+      "fuˊ",
+      "fuˋ",
+      "fuˇ",
+      "fu"
+    ],
+    "memoryTip": "「父」在「岳父」讀 fuˊ（去聲 24・調號 ˊ），在「義父爺」讀 fuˋ（上聲 53・調號 ˋ），留意語境與調型差別"
+  },
+  {
+    "id": "TTR10",
+    "dialect": "raoping",
+    "level": "elementary",
+    "char": "椒",
+    "a": {
+      "phrase": "番椒",
+      "targetIndex": 1,
+      "answer": "ziauˇ",
+      "meaning": "植物名",
+      "wordPinyin": "fanˇ ziauˇ",
+      "audioId": "hk0000002793-1-4",
+      "moeSerial": "7009"
+    },
+    "b": {
+      "phrase": "辣椒仔",
+      "targetIndex": 1,
+      "answer": "ziauˋ",
+      "meaning": "植物名",
+      "wordPinyin": "lad ziauˋ erˋ",
+      "audioId": "hk0000007332-1-4",
+      "moeSerial": "10253"
+    },
+    "choices": [
+      "ziauˇ",
+      "ziauˋ",
+      "ziau",
+      "ziauˊ"
+    ],
+    "memoryTip": "「椒」在「番椒」讀 ziauˇ（陰平 11・調號 ˇ），在「辣椒仔」讀 ziauˋ（上聲 53・調號 ˋ），留意語境與調型差別"
+  },
+  {
+    "id": "TTR11",
+    "dialect": "raoping",
+    "level": "junior",
+    "char": "聚",
+    "a": {
+      "phrase": "團聚",
+      "targetIndex": 1,
+      "answer": "ciˊ",
+      "meaning": "團圓聚集在一起",
+      "wordPinyin": "ton ciˊ",
+      "audioId": "hk0000013138-1-4",
+      "moeSerial": "14369"
+    },
+    "b": {
+      "phrase": "目聚聚",
+      "targetIndex": 1,
+      "answer": "ciˋ",
+      "meaning": "形容用力瞇眼的樣子",
+      "wordPinyin": "mugˋ ciˋ ciˋ",
+      "audioId": "hk0000008906-1-4",
+      "moeSerial": "11400"
+    },
+    "choices": [
+      "ciˊ",
+      "ciˋ",
+      "ci",
+      "ciˇ"
+    ],
+    "memoryTip": "「聚」在「團聚」讀 ciˊ（去聲 24・調號 ˊ），在「目聚聚」讀 ciˋ（上聲 53・調號 ˋ），留意語境與調型差別"
+  },
+  {
+    "id": "TTR12",
+    "dialect": "raoping",
+    "level": "junior",
+    "char": "難",
+    "a": {
+      "phrase": "好人難做",
+      "targetIndex": 2,
+      "answer": "nan",
+      "meaning": "好意幫助他人而受牽累時感嘆的話",
+      "wordPinyin": "hoˋ ngin nan zoˋ",
+      "audioId": "hk0000005509-1-4",
+      "moeSerial": "8937"
+    },
+    "b": {
+      "phrase": "劫難",
+      "targetIndex": 1,
+      "answer": "nanˊ",
+      "meaning": "命中註定的災難",
+      "wordPinyin": "giabˋ nanˊ",
+      "audioId": "hk0000003787-1-4",
+      "moeSerial": "7715"
+    },
+    "choices": [
+      "nan",
+      "nanˊ",
+      "nanˋ",
+      "nanˇ"
+    ],
+    "memoryTip": "「難」在「好人難做」讀 nan（陽平 55・無調號），在「劫難」讀 nanˊ（去聲 24・調號 ˊ），留意語境與調型差別"
+  },
+  {
+    "id": "TTR13",
+    "dialect": "raoping",
+    "level": "junior",
+    "char": "啾",
+    "a": {
+      "phrase": "啾啾滾",
+      "targetIndex": 0,
+      "answer": "ziuˋ",
+      "meaning": "狀聲詞",
+      "wordPinyin": "ziuˋ ziuˋ gunˋ",
+      "audioId": "hk0000006621-1-4",
+      "moeSerial": "9769"
+    },
+    "b": {
+      "phrase": "啾紅",
+      "targetIndex": 0,
+      "answer": "ziuˇ",
+      "meaning": "很紅",
+      "wordPinyin": "ziuˇ fung",
+      "audioId": "hk0000006598-1-4",
+      "moeSerial": "9760"
+    },
+    "choices": [
+      "ziuˋ",
+      "ziuˇ",
+      "ziu",
+      "ziuˊ"
+    ],
+    "memoryTip": "「啾」在「啾啾滾」讀 ziuˋ（上聲 53・調號 ˋ），在「啾紅」讀 ziuˇ（陰平 11・調號 ˇ），留意語境與調型差別"
+  },
+  {
+    "id": "TTR14",
+    "dialect": "raoping",
+    "level": "junior",
+    "char": "異",
+    "a": {
+      "phrase": "異鄉",
+      "targetIndex": 0,
+      "answer": "rhiˊ",
+      "meaning": "故鄉以外的地方",
+      "wordPinyin": "rhiˊ hiongˇ",
+      "audioId": "hk0000005735-1-4",
+      "moeSerial": "9112"
+    },
+    "b": {
+      "phrase": "詭異",
+      "targetIndex": 1,
+      "answer": "rhiˋ",
+      "meaning": "奇特怪異",
+      "wordPinyin": "guiˋ rhiˋ",
+      "audioId": "hk0000004753-1-4",
+      "moeSerial": "8412"
+    },
+    "choices": [
+      "rhiˊ",
+      "rhiˋ",
+      "rhi",
+      "rhiˇ"
+    ],
+    "memoryTip": "「異」在「異鄉」讀 rhiˊ（去聲 24・調號 ˊ），在「詭異」讀 rhiˋ（上聲 53・調號 ˋ），留意語境與調型差別"
+  },
+  {
+    "id": "TTR15",
+    "dialect": "raoping",
+    "level": "junior",
+    "char": "相",
+    "a": {
+      "phrase": "樣相",
+      "targetIndex": 1,
+      "answer": "siongˋ",
+      "meaning": "（貶）樣子、嘴臉",
+      "wordPinyin": "rhiongˊ siongˋ",
+      "audioId": "hk0000006193-1-4",
+      "moeSerial": "9458"
+    },
+    "b": {
+      "phrase": "供求相應",
+      "targetIndex": 2,
+      "answer": "siongˇ",
+      "meaning": "供應和需求相互符合",
+      "wordPinyin": "giungˇ kiu siongˇ rhinˋ",
+      "audioId": "hk0000004269-1-4",
+      "moeSerial": "8060"
+    },
+    "choices": [
+      "siongˋ",
+      "siongˇ",
+      "siongˊ",
+      "siong"
+    ],
+    "memoryTip": "「相」在「樣相」讀 siongˋ（上聲 53・調號 ˋ），在「供求相應」讀 siongˇ（陰平 11・調號 ˇ），留意語境與調型差別"
+  },
+  {
+    "id": "TTR16",
+    "dialect": "raoping",
+    "level": "junior",
+    "char": "茉",
+    "a": {
+      "phrase": "茉莉",
+      "targetIndex": 0,
+      "answer": "mad",
+      "meaning": "植物名",
+      "wordPinyin": "mad liˊ",
+      "audioId": "hk0000008244-1-4",
+      "moeSerial": "10900"
+    },
+    "b": {
+      "phrase": "茉莉花",
+      "targetIndex": 0,
+      "answer": "madˋ",
+      "meaning": "茉莉所開的花朵",
+      "wordPinyin": "madˋ liˊ faˇ",
+      "audioId": "hk0000008245-1-4",
+      "moeSerial": "10901"
+    },
+    "choices": [
+      "mad",
+      "madˋ",
+      "mag",
+      "magˋ"
+    ],
+    "memoryTip": "「茉」在「茉莉」讀 mad（陽入 5・入聲無調號），在「茉莉花」讀 madˋ（陰入 2・入聲調號 ˋ），留意語境與調型差別"
+  },
+  {
+    "id": "TTR17",
+    "dialect": "raoping",
+    "level": "junior",
+    "char": "調",
+    "a": {
+      "phrase": "南腔北調",
+      "targetIndex": 3,
+      "answer": "tiauˊ",
+      "meaning": "兼具各地的腔調",
+      "wordPinyin": "nam kiongˇ bedˋ tiauˊ",
+      "audioId": "hk0000009055-1-4",
+      "moeSerial": "11503"
+    },
+    "b": {
+      "phrase": "調劑",
+      "targetIndex": 0,
+      "answer": "tiau",
+      "meaning": "1.中和生活上的苦樂情緒",
+      "wordPinyin": "tiau ziˋ",
+      "audioId": "hk0000012836-1-4",
+      "moeSerial": "14148"
+    },
+    "choices": [
+      "tiauˊ",
+      "tiau",
+      "tiauˋ",
+      "tiauˇ"
+    ],
+    "memoryTip": "「調」在「南腔北調」讀 tiauˊ（去聲 24・調號 ˊ），在「調劑」讀 tiau（陽平 55・無調號），留意語境與調型差別"
+  },
+  {
+    "id": "TTR18",
+    "dialect": "raoping",
+    "level": "junior",
+    "char": "濫",
+    "a": {
+      "phrase": "淡濫淡濫",
+      "targetIndex": 1,
+      "answer": "lamˊ",
+      "meaning": "指食物淡而無味",
+      "wordPinyin": "tamˇ lamˊ tamˇ lamˊ",
+      "audioId": "hk0000012566-1-4",
+      "moeSerial": "13974"
+    },
+    "b": {
+      "phrase": "目汁濫泔",
+      "targetIndex": 2,
+      "answer": "lam",
+      "meaning": "淚流滿面的樣子",
+      "wordPinyin": "mugˋ zhibˋ lam gamˇ",
+      "audioId": "hk0000008919-1-4",
+      "moeSerial": "11410"
+    },
+    "choices": [
+      "lamˊ",
+      "lam",
+      "lamˋ",
+      "lamˇ"
+    ],
+    "memoryTip": "「濫」在「淡濫淡濫」讀 lamˊ（去聲 24・調號 ˊ），在「目汁濫泔」讀 lam（陽平 55・無調號），留意語境與調型差別"
+  },
+  {
+    "id": "TTR19",
+    "dialect": "raoping",
+    "level": "junior",
+    "char": "信",
+    "a": {
+      "phrase": "信仃仃",
+      "targetIndex": 0,
+      "answer": "sinˋ",
+      "meaning": "深信不疑",
+      "wordPinyin": "sinˋ dangˇ dangˇ",
+      "audioId": "hk0000014048-1-4",
+      "moeSerial": "15054"
+    },
+    "b": {
+      "phrase": "送信仔",
+      "targetIndex": 1,
+      "answer": "sinˇ",
+      "meaning": "傳遞消息或書信",
+      "wordPinyin": "sungˋ sinˇ erˋ",
+      "audioId": "hk0000012396-1-4",
+      "moeSerial": "13862"
+    },
+    "choices": [
+      "sinˋ",
+      "sinˇ",
+      "sinˊ",
+      "sin"
+    ],
+    "memoryTip": "「信」在「信仃仃」讀 sinˋ（上聲 53・調號 ˋ），在「送信仔」讀 sinˇ（陰平 11・調號 ˇ），留意語境與調型差別"
+  },
+  {
+    "id": "TTR20",
+    "dialect": "raoping",
+    "level": "junior",
+    "char": "漕",
+    "a": {
+      "phrase": "漕垃圾",
+      "targetIndex": 0,
+      "answer": "coˋ",
+      "meaning": "把垃圾傾倒出來",
+      "wordPinyin": "coˋ lebˋ sebˋ",
+      "audioId": "hk0000002341-2-4-1",
+      "moeSerial": "16276"
+    },
+    "b": {
+      "phrase": "漕忒",
+      "targetIndex": 0,
+      "answer": "co",
+      "meaning": "1.倒光",
+      "wordPinyin": "co tedˋ",
+      "audioId": "hk0000002339-2-4-1",
+      "moeSerial": "16274"
+    },
+    "choices": [
+      "coˋ",
+      "co",
+      "coˇ",
+      "coˊ"
+    ],
+    "memoryTip": "「漕」在「漕垃圾」讀 coˋ（上聲 53・調號 ˋ），在「漕忒」讀 co（陽平 55・無調號），留意語境與調型差別"
+  },
+  {
+    "id": "TTZ01",
+    "dialect": "zhaoan",
+    "level": "elementary",
+    "char": "謂",
+    "a": {
+      "phrase": "毋謂",
+      "targetIndex": 1,
+      "answer": "bbuiˆ",
+      "meaning": "不要緊、沒關係，不怕",
+      "wordPinyin": "mˇ bbuiˆ",
+      "audioId": "hk0000008151-2-5-1",
+      "moeSerial": "14808"
+    },
+    "b": {
+      "phrase": "稱謂",
+      "targetIndex": 1,
+      "answer": "bbui",
+      "meaning": "對人或物所附加的名稱、稱呼",
+      "wordPinyin": "chinˇ bbui",
+      "audioId": "hk0000001246-1-5",
+      "moeSerial": "5642"
+    },
+    "choices": [
+      "bbuiˆ",
+      "bbui",
+      "bbuiˋ",
+      "bbuiˊ"
+    ],
+    "memoryTip": "「謂」在「毋謂」讀 bbuiˆ（上聲 31・調號 ˆ），在「稱謂」讀 bbui（去聲 55・無調號），留意語境與調型差別"
+  },
+  {
+    "id": "TTZ02",
+    "dialect": "zhaoan",
+    "level": "elementary",
+    "char": "媽",
+    "a": {
+      "phrase": "公媽",
+      "targetIndex": 1,
+      "answer": "maˆ",
+      "meaning": "祖先",
+      "wordPinyin": "gungˇ maˆ",
+      "audioId": "hk0000000020-2-5-3",
+      "moeSerial": "13546"
+    },
+    "b": {
+      "phrase": "阿媽",
+      "targetIndex": 1,
+      "answer": "maˋ",
+      "meaning": "1.稱謂",
+      "wordPinyin": "aˇ maˋ",
+      "audioId": "hk0000000014-2-5-1",
+      "moeSerial": "13544"
+    },
+    "choices": [
+      "maˆ",
+      "maˋ",
+      "maˇ",
+      "maˊ"
+    ],
+    "memoryTip": "「媽」在「公媽」讀 maˆ（上聲 31・調號 ˆ），在「阿媽」讀 maˋ（陽平 53・調號 ˋ），留意語境與調型差別"
+  },
+  {
+    "id": "TTZ03",
+    "dialect": "zhaoan",
+    "level": "elementary",
+    "char": "量",
+    "a": {
+      "phrase": "量穀",
+      "targetIndex": 0,
+      "answer": "liongˋ",
+      "meaning": "用秤來量秤穀子的重量",
+      "wordPinyin": "liongˋ guˊ",
+      "audioId": "hk0000007736-1-5",
+      "moeSerial": "9172"
+    },
+    "b": {
+      "phrase": "估量",
+      "targetIndex": 1,
+      "answer": "liong",
+      "meaning": "估計、推算",
+      "wordPinyin": "guˆ liong",
+      "audioId": "hk0000004586-1-5",
+      "moeSerial": "7404"
+    },
+    "choices": [
+      "liongˋ",
+      "liong",
+      "liongˊ",
+      "liongˆ"
+    ],
+    "memoryTip": "「量」在「量穀」讀 liongˋ（陽平 53・調號 ˋ），在「估量」讀 liong（去聲 55・無調號），留意語境與調型差別"
+  },
+  {
+    "id": "TTZ04",
+    "dialect": "zhaoan",
+    "level": "elementary",
+    "char": "盎",
+    "a": {
+      "phrase": "盎肚",
+      "targetIndex": 0,
+      "answer": "angˆ",
+      "meaning": "言人器量狹小或吝嗇",
+      "wordPinyin": "angˆ duˆ",
+      "audioId": "hk0000011430-2-5-1",
+      "moeSerial": "15334"
+    },
+    "b": {
+      "phrase": "酒盎",
+      "targetIndex": 1,
+      "answer": "angˇ",
+      "meaning": "一種口小腹大，用來盛酒的容器",
+      "wordPinyin": "ziuˆ angˇ",
+      "audioId": "hk0000006611-2-5-1",
+      "moeSerial": "14608"
+    },
+    "choices": [
+      "angˆ",
+      "angˇ",
+      "angˊ",
+      "angˋ"
+    ],
+    "memoryTip": "「盎」在「盎肚」讀 angˆ（上聲 31・調號 ˆ），在「酒盎」讀 angˇ（陰平 11・調號 ˇ），留意語境與調型差別"
+  },
+  {
+    "id": "TTZ05",
+    "dialect": "zhaoan",
+    "level": "elementary",
+    "char": "提",
+    "a": {
+      "phrase": "提倡",
+      "targetIndex": 0,
+      "answer": "teˋ",
+      "meaning": "鼓勵、倡導某種事物或風氣",
+      "wordPinyin": "teˋ chongˆ",
+      "audioId": "hk0000012734-1-5",
+      "moeSerial": "11884"
+    },
+    "b": {
+      "phrase": "提蹛",
+      "targetIndex": 0,
+      "answer": "te",
+      "meaning": "拿著",
+      "wordPinyin": "te daiˆ",
+      "audioId": "hk0000008983-2-5-1",
+      "moeSerial": "14946"
+    },
+    "choices": [
+      "teˋ",
+      "te",
+      "teˇ",
+      "teˊ"
+    ],
+    "memoryTip": "「提」在「提倡」讀 teˋ（陽平 53・調號 ˋ），在「提蹛」讀 te（去聲 55・無調號），留意語境與調型差別"
+  },
+  {
+    "id": "TTZ06",
+    "dialect": "zhaoan",
+    "level": "elementary",
+    "char": "伸",
+    "a": {
+      "phrase": "伸一兜",
+      "targetIndex": 0,
+      "answer": "chin",
+      "meaning": "剩下一點點",
+      "wordPinyin": "chin rhidˊ deuˇ",
+      "audioId": "hk0000001776-2-5-1",
+      "moeSerial": "13857"
+    },
+    "b": {
+      "phrase": "伸冤",
+      "targetIndex": 0,
+      "answer": "chinˇ",
+      "meaning": "讓冤情得以解決",
+      "wordPinyin": "chinˇ bbienˇ",
+      "audioId": "hk0000001759-1-5",
+      "moeSerial": "5933"
+    },
+    "choices": [
+      "chin",
+      "chinˇ",
+      "chinˋ",
+      "chinˊ"
+    ],
+    "memoryTip": "「伸」在「伸一兜」讀 chin（去聲 55・無調號），在「伸冤」讀 chinˇ（陰平 11・調號 ˇ），留意語境與調型差別"
+  },
+  {
+    "id": "TTZ07",
+    "dialect": "zhaoan",
+    "level": "elementary",
+    "char": "滿",
+    "a": {
+      "phrase": "期滿",
+      "targetIndex": 1,
+      "answer": "manˆ",
+      "meaning": "到達約定的期限",
+      "wordPinyin": "kiˋ manˆ",
+      "audioId": "hk0000006741-1-5",
+      "moeSerial": "8645"
+    },
+    "b": {
+      "phrase": "滿叔",
+      "targetIndex": 0,
+      "answer": "manˇ",
+      "meaning": "排行最小的叔父",
+      "wordPinyin": "manˇ shuˊ",
+      "audioId": "hk0000008278-1-5",
+      "moeSerial": "9462"
+    },
+    "choices": [
+      "manˆ",
+      "manˇ",
+      "manˋ",
+      "manˊ"
+    ],
+    "memoryTip": "「滿」在「期滿」讀 manˆ（上聲 31・調號 ˆ），在「滿叔」讀 manˇ（陰平 11・調號 ˇ），留意語境與調型差別"
+  },
+  {
+    "id": "TTZ08",
+    "dialect": "zhaoan",
+    "level": "elementary",
+    "char": "興",
+    "a": {
+      "phrase": "復興",
+      "targetIndex": 1,
+      "answer": "hinˇ",
+      "meaning": "衰微後使其再度興盛起來，以恢復衰微前的情況",
+      "wordPinyin": "fu hinˇ",
+      "audioId": "hk0000003232-1-5",
+      "moeSerial": "6669"
+    },
+    "b": {
+      "phrase": "興事",
+      "targetIndex": 0,
+      "answer": "hinˆ",
+      "meaning": "好管閒事",
+      "wordPinyin": "hinˆ su",
+      "audioId": "hk0000005068-2-5-1",
+      "moeSerial": "14427"
+    },
+    "choices": [
+      "hinˇ",
+      "hinˆ",
+      "hin",
+      "hinˊ"
+    ],
+    "memoryTip": "「興」在「復興」讀 hinˇ（陰平 11・調號 ˇ），在「興事」讀 hinˆ（上聲 31・調號 ˆ），留意語境與調型差別"
+  },
+  {
+    "id": "TTZ09",
+    "dialect": "zhaoan",
+    "level": "elementary",
+    "char": "教",
+    "a": {
+      "phrase": "教壞人",
+      "targetIndex": 0,
+      "answer": "gauˇ",
+      "meaning": "把人給教壞，使其行為偏差",
+      "wordPinyin": "gauˇ fai nginˋ",
+      "audioId": "hk0000003591-1-5",
+      "moeSerial": "6861"
+    },
+    "b": {
+      "phrase": "傳教",
+      "targetIndex": 1,
+      "answer": "gauˆ",
+      "meaning": "傳布宗教教義",
+      "wordPinyin": "chenˋ gauˆ",
+      "audioId": "hk0000001448-1-5",
+      "moeSerial": "5756"
+    },
+    "choices": [
+      "gauˇ",
+      "gauˆ",
+      "gau",
+      "gauˊ"
+    ],
+    "memoryTip": "「教」在「教壞人」讀 gauˇ（陰平 11・調號 ˇ），在「傳教」讀 gauˆ（上聲 31・調號 ˆ），留意語境與調型差別"
+  },
+  {
+    "id": "TTZ10",
+    "dialect": "zhaoan",
+    "level": "elementary",
+    "char": "耗",
+    "a": {
+      "phrase": "消耗",
+      "targetIndex": 1,
+      "answer": "hooˇ",
+      "meaning": "消遣、戲弄",
+      "wordPinyin": "siooˇ hooˇ",
+      "audioId": "hk0000011380-1-5",
+      "moeSerial": "11173"
+    },
+    "b": {
+      "phrase": "耗損",
+      "targetIndex": 0,
+      "answer": "hooˆ",
+      "meaning": "因使用而漸漸減損",
+      "wordPinyin": "hooˆ sunˆ",
+      "audioId": "hk0000005450-1-5",
+      "moeSerial": "7868"
+    },
+    "choices": [
+      "hooˇ",
+      "hooˆ",
+      "hooˋ",
+      "hoo"
+    ],
+    "memoryTip": "「耗」在「消耗」讀 hooˇ（陰平 11・調號 ˇ），在「耗損」讀 hooˆ（上聲 31・調號 ˆ），留意語境與調型差別"
+  },
+  {
+    "id": "TTZ11",
+    "dialect": "zhaoan",
+    "level": "junior",
+    "char": "丈",
+    "a": {
+      "phrase": "你丈夫",
+      "targetIndex": 1,
+      "answer": "chong",
+      "meaning": "你的先生、你的老公",
+      "wordPinyin": "henˋ chong buˇ",
+      "audioId": "hk0000009312-2-5-1",
+      "moeSerial": "15014"
+    },
+    "b": {
+      "phrase": "姑丈",
+      "targetIndex": 1,
+      "answer": "chongˇ",
+      "meaning": "姑姑的丈夫",
+      "wordPinyin": "guˇ chongˇ",
+      "audioId": "hk0000007907-2-5-1",
+      "moeSerial": "168"
+    },
+    "choices": [
+      "chong",
+      "chongˇ",
+      "chongˆ",
+      "chongˋ"
+    ],
+    "memoryTip": "「丈」在「你丈夫」讀 chong（去聲 55・無調號），在「姑丈」讀 chongˇ（陰平 11・調號 ˇ），留意語境與調型差別"
+  },
+  {
+    "id": "TTZ12",
+    "dialect": "zhaoan",
+    "level": "junior",
+    "char": "係",
+    "a": {
+      "phrase": "係仰子",
+      "targetIndex": 0,
+      "answer": "he",
+      "meaning": "是怎樣",
+      "wordPinyin": "he ngiong zuˆ",
+      "audioId": "hk0000005082-2-5-1",
+      "moeSerial": "14432"
+    },
+    "b": {
+      "phrase": "裙帶關係",
+      "targetIndex": 3,
+      "answer": "heˇ",
+      "meaning": "譏諷人憑藉著妻子的關係而獲得某些利益",
+      "wordPinyin": "kunˋ daiˆ guanˇ heˇ",
+      "audioId": "hk0000007046-1-5",
+      "moeSerial": "8814"
+    },
+    "choices": [
+      "he",
+      "heˇ",
+      "heˋ",
+      "heˆ"
+    ],
+    "memoryTip": "「係」在「係仰子」讀 he（去聲 55・無調號），在「裙帶關係」讀 heˇ（陰平 11・調號 ˇ），留意語境與調型差別"
+  },
+  {
+    "id": "TTZ13",
+    "dialect": "zhaoan",
+    "level": "junior",
+    "char": "像",
+    "a": {
+      "phrase": "塑像",
+      "targetIndex": 1,
+      "answer": "siong",
+      "meaning": "以黏土、油土或蠟等材料塑造而成的作品",
+      "wordPinyin": "sooˊ siong",
+      "audioId": "hk0000014784-1-5",
+      "moeSerial": "13102"
+    },
+    "b": {
+      "phrase": "影像",
+      "targetIndex": 1,
+      "answer": "siongˆ",
+      "meaning": "實物經由攝、錄影而存留在膠片、影碟等載體上的畫面",
+      "wordPinyin": "rhiangˆ siongˆ",
+      "audioId": "hk0000005818-1-5",
+      "moeSerial": "8095"
+    },
+    "choices": [
+      "siong",
+      "siongˆ",
+      "siongˊ",
+      "siongˇ"
+    ],
+    "memoryTip": "「像」在「塑像」讀 siong（去聲 55・無調號），在「影像」讀 siongˆ（上聲 31・調號 ˆ），留意語境與調型差別"
+  },
+  {
+    "id": "TTZ14",
+    "dialect": "zhaoan",
+    "level": "junior",
+    "char": "綿",
+    "a": {
+      "phrase": "剁綿",
+      "targetIndex": 1,
+      "answer": "mien",
+      "meaning": "用刀持續向下砍，直至非常細密",
+      "wordPinyin": "dogˋ mien",
+      "audioId": "hk0000002375-1-5",
+      "moeSerial": "6218"
+    },
+    "b": {
+      "phrase": "綿延",
+      "targetIndex": 0,
+      "answer": "mienˋ",
+      "meaning": "連續不斷",
+      "wordPinyin": "mienˋ rhenˋ",
+      "audioId": "hk0000008549-1-5",
+      "moeSerial": "9636"
+    },
+    "choices": [
+      "mien",
+      "mienˋ",
+      "mienˊ",
+      "mienˆ"
+    ],
+    "memoryTip": "「綿」在「剁綿」讀 mien（去聲 55・無調號），在「綿延」讀 mienˋ（陽平 53・調號 ˋ），留意語境與調型差別"
+  },
+  {
+    "id": "TTZ15",
+    "dialect": "zhaoan",
+    "level": "junior",
+    "char": "調",
+    "a": {
+      "phrase": "南腔北調",
+      "targetIndex": 3,
+      "answer": "teeu",
+      "meaning": "兼具各地的語言與腔調",
+      "wordPinyin": "namˋ kiongˇ bedˊ teeu",
+      "audioId": "hk0000009055-1-5",
+      "moeSerial": "9900"
+    },
+    "b": {
+      "phrase": "調劑",
+      "targetIndex": 0,
+      "answer": "teeuˋ",
+      "meaning": "1.中和生活上的苦樂情緒",
+      "wordPinyin": "teeuˋ zeˆ",
+      "audioId": "hk0000012836-1-5",
+      "moeSerial": "11944"
+    },
+    "choices": [
+      "teeu",
+      "teeuˋ",
+      "teeuˊ",
+      "teeuˆ"
+    ],
+    "memoryTip": "「調」在「南腔北調」讀 teeu（去聲 55・無調號），在「調劑」讀 teeuˋ（陽平 53・調號 ˋ），留意語境與調型差別"
+  },
+  {
+    "id": "TTZ16",
+    "dialect": "zhaoan",
+    "level": "junior",
+    "char": "重",
+    "a": {
+      "phrase": "隆重",
+      "targetIndex": 1,
+      "answer": "chung",
+      "meaning": "盛大而鄭重",
+      "wordPinyin": "lungˋ chung",
+      "audioId": "hk0000008127-1-5",
+      "moeSerial": "9387"
+    },
+    "b": {
+      "phrase": "重疊",
+      "targetIndex": 0,
+      "answer": "chungˋ",
+      "meaning": "層層相疊",
+      "wordPinyin": "chungˋ teebˋ",
+      "audioId": "hk0000001279-1-5",
+      "moeSerial": "5665"
+    },
+    "choices": [
+      "chung",
+      "chungˋ",
+      "chungˆ",
+      "chungˊ"
+    ],
+    "memoryTip": "「重」在「隆重」讀 chung（去聲 55・無調號），在「重疊」讀 chungˋ（陽平 53・調號 ˋ），留意語境與調型差別"
+  },
+  {
+    "id": "TTZ17",
+    "dialect": "zhaoan",
+    "level": "junior",
+    "char": "剾",
+    "a": {
+      "phrase": "倒頭剾",
+      "targetIndex": 2,
+      "answer": "kauˇ",
+      "meaning": "指著牛罵馬，意為間接罵人",
+      "wordPinyin": "dooˆ teuˋ kauˇ",
+      "audioId": "hk0000014508-2-5-1",
+      "moeSerial": "15698"
+    },
+    "b": {
+      "phrase": "剾子",
+      "targetIndex": 0,
+      "answer": "kauˋ",
+      "meaning": "裝有利刃，刮平木材所用的工具",
+      "wordPinyin": "kauˋ zuˆ",
+      "audioId": "hk0000010062-2-5-1",
+      "moeSerial": "15131"
+    },
+    "choices": [
+      "kauˇ",
+      "kauˋ",
+      "kauˆ",
+      "kau"
+    ],
+    "memoryTip": "「剾」在「倒頭剾」讀 kauˇ（陰平 11・調號 ˇ），在「剾子」讀 kauˋ（陽平 53・調號 ˋ），留意語境與調型差別"
+  },
+  {
+    "id": "TTZ18",
+    "dialect": "zhaoan",
+    "level": "junior",
+    "char": "問",
+    "a": {
+      "phrase": "入莊問俗",
+      "targetIndex": 2,
+      "answer": "munˆ",
+      "meaning": "到了新環境要明瞭當地習俗，以適應那裡的環境",
+      "wordPinyin": "ngibˋ zongˇ munˆ siu",
+      "audioId": "hk0000009399-1-5",
+      "moeSerial": "10082"
+    },
+    "b": {
+      "phrase": "無問題",
+      "targetIndex": 1,
+      "answer": "mun",
+      "meaning": "沒問題",
+      "wordPinyin": "moˋ mun teˋ",
+      "audioId": "hk0000008718-1-5",
+      "moeSerial": "9724"
+    },
+    "choices": [
+      "munˆ",
+      "mun",
+      "munˇ",
+      "munˊ"
+    ],
+    "memoryTip": "「問」在「入莊問俗」讀 munˆ（上聲 31・調號 ˆ），在「無問題」讀 mun（去聲 55・無調號），留意語境與調型差別"
+  },
+  {
+    "id": "TTZ19",
+    "dialect": "zhaoan",
+    "level": "junior",
+    "char": "動",
+    "a": {
+      "phrase": "動筆",
+      "targetIndex": 0,
+      "answer": "tungˇ",
+      "meaning": "著手拿筆去書寫或作畫",
+      "wordPinyin": "tungˇ bidˊ",
+      "audioId": "hk0000013300-1-5",
+      "moeSerial": "12215"
+    },
+    "b": {
+      "phrase": "動機",
+      "targetIndex": 0,
+      "answer": "tung",
+      "meaning": "一開始引發人從事某種行為的力量和念頭",
+      "wordPinyin": "tung giˇ",
+      "audioId": "hk0000013345-1-5",
+      "moeSerial": "12239"
+    },
+    "choices": [
+      "tungˇ",
+      "tung",
+      "tungˆ",
+      "tungˋ"
+    ],
+    "memoryTip": "「動」在「動筆」讀 tungˇ（陰平 11・調號 ˇ），在「動機」讀 tung（去聲 55・無調號），留意語境與調型差別"
+  },
+  {
+    "id": "TTZ20",
+    "dialect": "zhaoan",
+    "level": "junior",
+    "char": "灣",
+    "a": {
+      "phrase": "海灣",
+      "targetIndex": 1,
+      "answer": "bbanˇ",
+      "meaning": "海水深入陸地後所形成的寬廣港灣",
+      "wordPinyin": "hoiˆ bbanˇ",
+      "audioId": "hk0000005578-1-5",
+      "moeSerial": "7927"
+    },
+    "b": {
+      "phrase": "臺灣事",
+      "targetIndex": 1,
+      "answer": "bbanˋ",
+      "meaning": "凡流通於臺灣地區的各族群語言等皆可稱為臺灣話",
+      "wordPinyin": "taiˋ bbanˋ su",
+      "audioId": "hk0000013114-2-5-1",
+      "moeSerial": "15534"
+    },
+    "choices": [
+      "bbanˇ",
+      "bbanˋ",
+      "bbanˆ",
+      "bbanˊ"
+    ],
+    "memoryTip": "「灣」在「海灣」讀 bbanˇ（陰平 11・調號 ˇ），在「臺灣事」讀 bbanˋ（陽平 53・調號 ˋ），留意語境與調型差別"
   }
 ];

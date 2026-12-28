@@ -1,7 +1,7 @@
 export type QuestionType = 'sound' | 'shape';
 
-/** 目前已啟用的客語腔調（架構預留 dapu / raoping / zhaoan 擴充） */
-export type HakkaDialect = 'sixian' | 'hailu';
+/** 全國語文競賽臺灣客語五大腔調 */
+export type HakkaDialect = 'sixian' | 'hailu' | 'dapu' | 'raoping' | 'zhaoan';
 
 /** 題目所屬學程組別 */
 export type GradeLevel = 'elementary' | 'junior';

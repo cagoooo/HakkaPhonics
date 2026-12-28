@@ -1,4 +1,5 @@
 import type { GradeLevel, HakkaDialect, Question, QuestionCategory, QuestionType } from '../types';
+import { isHakkaDialect } from './dialectLevel';
 
 function escapeCsvCell(v: string | number | undefined): string {
   const s = String(v ?? '');
@@ -98,7 +99,8 @@ export function parseCsvToQuestions(
       errors.push(`第 ${i + 1} 列缺少必要欄位（phrase / targetChar / answer / choice2~4）`);
       continue;
     }
-    const dialect: HakkaDialect = get('dialect') === 'hailu' ? 'hailu' : defaultDialect;
+    const rawDialect = get('dialect').toLowerCase();
+    const dialect: HakkaDialect = isHakkaDialect(rawDialect) ? rawDialect : defaultDialect;
     const level: GradeLevel = get('level') === 'junior' ? 'junior' : 'elementary';
     const type: QuestionType = get('type') === 'shape' ? 'shape' : 'sound';
     const category = (get('category') || '校本自訂') as QuestionCategory;

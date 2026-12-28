@@ -7,8 +7,7 @@ import { buildScopeShareUrl, getLevelMeta, LEVEL_OPTIONS, siteBaseUrl } from '..
 interface DialectLevelSwitcherProps {
   dialect: HakkaDialect;
   levelScope: LevelScope;
-  sixianTotal: number;
-  hailuTotal: number;
+  dialectCounts: Record<HakkaDialect, number>;
   elementaryCount: number;
   juniorCount: number;
   locked?: boolean;
@@ -19,8 +18,7 @@ interface DialectLevelSwitcherProps {
 export function DialectLevelSwitcher({
   dialect,
   levelScope,
-  sixianTotal,
-  hailuTotal,
+  dialectCounts,
   elementaryCount,
   juniorCount,
   locked = false,
@@ -65,86 +63,89 @@ export function DialectLevelSwitcher({
       aria-label="腔調與組別切換"
       className="no-print mb-5 rounded-2xl border border-[#e2d7c2] bg-white/95 shadow-xs px-4 py-3.5 sm:px-5 space-y-2.5"
     >
-      <div className="flex flex-col xl:flex-row xl:items-center justify-between gap-3">
-        {/* 第一層：腔調切換 */}
-        <div className="flex flex-wrap items-center gap-2">
-          <span className="text-xs font-extrabold text-[#1b3b5a] whitespace-nowrap">🗣️ 參賽腔調</span>
-          <div
-            role="group"
-            aria-label="選擇客語腔調"
-            className="inline-flex flex-wrap items-center gap-1.5 p-1 rounded-xl bg-[#f2ece0] border border-[#e3d9c5]"
-          >
-            {DIALECT_OPTIONS.map((opt) => {
-              const active = dialect === opt.value;
-              const cnt = opt.value === 'sixian' ? sixianTotal : hailuTotal;
-              return (
-                <button
-                  key={opt.value}
-                  type="button"
-                  aria-pressed={active}
-                  onClick={() => onChangeDialect(opt.value)}
-                  className={`px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold cursor-pointer transition inline-flex items-center gap-1.5 ${
-                    active
-                      ? opt.value === 'hailu'
-                        ? 'bg-[#2d6a4f] text-white shadow-xs'
-                        : 'bg-[#1b3b5a] text-white shadow-xs'
-                      : 'text-slate-700 hover:bg-white/80 hover:text-[#1b3b5a]'
-                  }`}
-                >
-                  <span>{opt.icon}</span>
-                  <span>{opt.label}</span>
-                  <span
-                    className={`text-[11px] font-extrabold px-1.5 rounded-full ${
-                      active ? 'bg-white/20 text-white' : 'bg-white text-slate-600'
+      <div className="flex flex-col gap-2.5">
+        {/* 第一層：全國賽五大腔調切換 */}
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div className="flex flex-wrap items-center gap-2">
+            <span className="text-xs font-extrabold text-[#1b3b5a] whitespace-nowrap">🗣️ 參賽腔調</span>
+            <div
+              role="group"
+              aria-label="選擇客語腔調"
+              className="inline-flex flex-wrap items-center gap-1.5 p-1 rounded-xl bg-[#f2ece0] border border-[#e3d9c5]"
+            >
+              {DIALECT_OPTIONS.map((opt) => {
+                const active = dialect === opt.value;
+                const cnt = dialectCounts[opt.value] ?? 0;
+                return (
+                  <button
+                    key={opt.value}
+                    type="button"
+                    aria-pressed={active}
+                    onClick={() => onChangeDialect(opt.value)}
+                    style={active ? { backgroundColor: opt.accentColor } : undefined}
+                    className={`px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold cursor-pointer transition inline-flex items-center gap-1.5 ${
+                      active
+                        ? 'text-white shadow-xs'
+                        : 'text-slate-700 hover:bg-white/80 hover:text-[#1b3b5a]'
                     }`}
                   >
-                    {cnt}
-                  </span>
-                </button>
-              );
-            })}
+                    <span>{opt.icon}</span>
+                    <span>{opt.label}</span>
+                    <span
+                      className={`text-[11px] font-extrabold px-1.5 rounded-full ${
+                        active ? 'bg-white/20 text-white' : 'bg-white text-slate-600'
+                      }`}
+                    >
+                      {cnt}
+                    </span>
+                  </button>
+                );
+              })}
+            </div>
           </div>
-          <span className="text-[11px] font-semibold text-slate-400 hidden sm:inline">
-            （架構預留大埔・饒平・詔安擴充）
+          <span className="text-[11px] font-extrabold px-2.5 py-1 rounded-full bg-[#eaf5ef] text-[#2d6a4f] border border-[#b7e4c7] whitespace-nowrap">
+            ✅ 全國賽五大腔調全收錄
           </span>
         </div>
 
         {/* 第二層：組別切換 + 複製入口連結 */}
-        <div className="flex flex-wrap items-center gap-2">
-          <span className="text-xs font-extrabold text-[#1b3b5a] whitespace-nowrap">📚 競賽組別</span>
-          <div
-            role="group"
-            aria-label="選擇國小組、國中組或跨組挑戰"
-            className="inline-flex flex-wrap items-center gap-1.5 p-1 rounded-xl bg-[#f2ece0] border border-[#e3d9c5]"
-          >
-            {LEVEL_OPTIONS.map((opt) => {
-              const active = levelScope === opt.value;
-              return (
-                <button
-                  key={opt.value}
-                  type="button"
-                  aria-pressed={active}
-                  onClick={() => onChangeLevel(opt.value)}
-                  className={`px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold cursor-pointer transition inline-flex items-center gap-1.5 ${
-                    active
-                      ? opt.value === 'junior'
-                        ? 'bg-[#c84b31] text-white shadow-xs'
-                        : 'bg-[#1b3b5a] text-white shadow-xs'
-                      : 'text-slate-700 hover:bg-white/80 hover:text-[#1b3b5a]'
-                  }`}
-                >
-                  <span>{opt.icon}</span>
-                  <span>{opt.label}</span>
-                  <span
-                    className={`text-[11px] font-extrabold px-1.5 rounded-full ${
-                      active ? 'bg-white/20 text-white' : 'bg-white text-slate-600'
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div className="flex flex-wrap items-center gap-2">
+            <span className="text-xs font-extrabold text-[#1b3b5a] whitespace-nowrap">📚 競賽組別</span>
+            <div
+              role="group"
+              aria-label="選擇國小組、國中組或跨組挑戰"
+              className="inline-flex flex-wrap items-center gap-1.5 p-1 rounded-xl bg-[#f2ece0] border border-[#e3d9c5]"
+            >
+              {LEVEL_OPTIONS.map((opt) => {
+                const active = levelScope === opt.value;
+                return (
+                  <button
+                    key={opt.value}
+                    type="button"
+                    aria-pressed={active}
+                    onClick={() => onChangeLevel(opt.value)}
+                    className={`px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold cursor-pointer transition inline-flex items-center gap-1.5 ${
+                      active
+                        ? opt.value === 'junior'
+                          ? 'bg-[#c84b31] text-white shadow-xs'
+                          : 'bg-[#1b3b5a] text-white shadow-xs'
+                        : 'text-slate-700 hover:bg-white/80 hover:text-[#1b3b5a]'
                     }`}
                   >
-                    {countOfLevel(opt.value)}
-                  </span>
-                </button>
-              );
-            })}
+                    <span>{opt.icon}</span>
+                    <span>{opt.label}</span>
+                    <span
+                      className={`text-[11px] font-extrabold px-1.5 rounded-full ${
+                        active ? 'bg-white/20 text-white' : 'bg-white text-slate-600'
+                      }`}
+                    >
+                      {countOfLevel(opt.value)}
+                    </span>
+                  </button>
+                );
+              })}
+            </div>
           </div>
 
           <button

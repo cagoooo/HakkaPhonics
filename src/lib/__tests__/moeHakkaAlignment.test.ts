@@ -1,10 +1,13 @@
 import { describe, expect, it } from 'vitest';
 import {
   BUILTIN_QUESTIONS,
+  DAPU_QUESTIONS,
   HAILU_QUESTIONS,
+  RAOPING_QUESTIONS,
   SHAPE_QUESTIONS,
   SIXIAN_QUESTIONS,
   SOUND_QUESTIONS,
+  ZHAOAN_QUESTIONS,
   buildQuizSet,
 } from '../../data/questions';
 import { TONE_TWIN_PAIRS } from '../../data/toneTwinPairs';
@@ -13,18 +16,25 @@ import { MOE_HAKKA_EVIDENCE } from '../../data/moeHakkaEvidence';
 import { isValidHakkaSyllable } from '../hakkaPinyin';
 import { filterByDialectAndLevel } from '../dialectLevel';
 
-describe('教育部《臺灣客語辭典》雙腔題庫查驗把關', () => {
-  it('四縣腔 400 題＋海陸腔 400 題（共 800 題）與 80 組雙胞胎規模完整', () => {
+const ALL_DIALECTS = ['sixian', 'hailu', 'dapu', 'raoping', 'zhaoan'] as const;
+
+describe('教育部《臺灣客語辭典》五大腔調題庫查驗把關', () => {
+  it('四縣、海陸、大埔、饒平、詔安各 400 題（共 2,000 題）與 200 組雙胞胎規模完整', () => {
     expect(SIXIAN_QUESTIONS).toHaveLength(400);
     expect(HAILU_QUESTIONS).toHaveLength(400);
-    expect(BUILTIN_QUESTIONS).toHaveLength(800);
-    expect(SOUND_QUESTIONS).toHaveLength(400);
-    expect(SHAPE_QUESTIONS).toHaveLength(400);
-    expect(TONE_TWIN_PAIRS).toHaveLength(40);
-    expect(SHAPE_TWIN_PAIRS).toHaveLength(40);
-    expect(new Set(BUILTIN_QUESTIONS.map((q) => q.id)).size).toBe(800);
+    expect(DAPU_QUESTIONS).toHaveLength(400);
+    expect(RAOPING_QUESTIONS).toHaveLength(400);
+    expect(ZHAOAN_QUESTIONS).toHaveLength(400);
+    expect(BUILTIN_QUESTIONS).toHaveLength(2000);
+    expect(SOUND_QUESTIONS).toHaveLength(1000);
+    expect(SHAPE_QUESTIONS).toHaveLength(1000);
+    expect(TONE_TWIN_PAIRS).toHaveLength(100);
+    expect(SHAPE_TWIN_PAIRS).toHaveLength(100);
+    expect(new Set(BUILTIN_QUESTIONS.map((q) => q.id)).size).toBe(2000);
 
-    for (const dialect of ['sixian', 'hailu'] as const) {
+    for (const dialect of ALL_DIALECTS) {
+      expect(TONE_TWIN_PAIRS.filter((p) => p.dialect === dialect)).toHaveLength(20);
+      expect(SHAPE_TWIN_PAIRS.filter((p) => p.dialect === dialect)).toHaveLength(20);
       for (const level of ['elementary', 'junior'] as const) {
         const sub = filterByDialectAndLevel(BUILTIN_QUESTIONS, dialect, level);
         expect(sub).toHaveLength(200);
@@ -34,7 +44,7 @@ describe('教育部《臺灣客語辭典》雙腔題庫查驗把關', () => {
     }
   });
 
-  it('每一題與每組雙胞胎皆有教育部《臺灣客語辭典》查證依據且欄位完全吻合', () => {
+  it('每一題與每組雙胞胎（共 2,400 筆）皆有教育部《臺灣客語辭典》查證依據且欄位完全吻合', () => {
     const items: Array<[string, string, string, string]> = [
       ...BUILTIN_QUESTIONS.map((q): [string, string, string, string] => [
         q.id,
@@ -61,7 +71,7 @@ describe('教育部《臺灣客語辭典》雙腔題庫查驗把關', () => {
       else if (ev[3] !== dialect) bad.push(`${id}: 腔調 ${dialect} != ${ev[3]}`);
     }
     expect(bad).toEqual([]);
-    expect(Object.keys(MOE_HAKKA_EVIDENCE)).toHaveLength(items.length);
+    expect(Object.keys(MOE_HAKKA_EVIDENCE)).toHaveLength(2400);
   });
 
   it('所有字音題正解與干擾選項皆通過該腔調《臺灣客語拼音方案》合法性檢驗', () => {
@@ -108,8 +118,8 @@ describe('教育部《臺灣客語辭典》雙腔題庫查驗把關', () => {
     expect(bad).toEqual([]);
   });
 
-  it('每個腔調與組別皆可獨立組出不重複的 200 題全國賽正式模擬卷（前半字音、後半字形）', () => {
-    for (const dialect of ['sixian', 'hailu'] as const) {
+  it('五大腔調各組別皆可獨立組出不重複的 200 題全國賽正式模擬卷（前半字音、後半字形）', () => {
+    for (const dialect of ALL_DIALECTS) {
       for (const level of ['elementary', 'junior'] as const) {
         const mock200 = buildQuizSet(BUILTIN_QUESTIONS, {
           dialect,

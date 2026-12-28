@@ -42,11 +42,9 @@ import { SHAPE_TWIN_PAIRS } from '../data/shapeTwinPairs';
 import { filterByDialectAndLevel, getLevelMeta } from '../lib/dialectLevel';
 import {
   DIALECT_META,
-  HAKKA_FINALS_ENTERING,
-  HAKKA_FINALS_NASAL,
-  HAKKA_FINALS_OPEN,
   assembleHakkaSyllable,
   compareHakkaPinyin,
+  getFinalsForDialect,
   getInitialsForDialect,
   getToneButtonsForBase,
   isEnteringBase,
@@ -1402,16 +1400,11 @@ export function PracticeTab({
     (q.type === 'sound' ? compareHakkaPinyin(userAns, q.answer) : userAns.trim() === q.answer.trim());
   const builtPinyin = typedPinyin.trim() || assembleHakkaSyllable(pInitial, pFinal, pTone);
   const currentBaseForTone = typedPinyin.trim()
-    ? typedPinyin.trim().replace(/[ˊˇˋ+]$/, '')
+    ? typedPinyin.trim().replace(/[ˊˇˋ+ˆ^]$/, '')
     : `${pInitial}${pFinal}`;
   const toneButtons = getToneButtonsForBase(dialect, currentBaseForTone);
   const initialsList = getInitialsForDialect(dialect);
-  const finalsList =
-    finalGroup === 'open'
-      ? HAKKA_FINALS_OPEN
-      : finalGroup === 'nasal'
-        ? HAKKA_FINALS_NASAL
-        : HAKKA_FINALS_ENTERING;
+  const finalsList = getFinalsForDialect(dialect, finalGroup);
   const answeredCount = Object.keys(answers).length;
   const unansweredCount = questions.length - answeredCount;
   const pct = Math.round(((currentIdx + 1) / questions.length) * 100);
@@ -1687,7 +1680,7 @@ export function PracticeTab({
                           handleSubmitPinyinBuild();
                         }
                       }}
-                      placeholder="例：siid、amˊ、sogˋ"
+                      placeholder="例：siid、amˊ、sadˆ、di+（^ 會自動轉 ˆ）"
                       className="w-full px-3 py-2 rounded-xl border border-[#d6c9b2] bg-white text-2xl font-extrabold font-hakka-py text-[#1b3b5a] focus:outline-none focus:border-[#1b3b5a]"
                     />
                   </div>
@@ -1705,7 +1698,13 @@ export function PracticeTab({
               {/* Step 1: 聲母 */}
               <div>
                 <div className="text-[11px] font-bold text-slate-500 mb-1">
-                  1. 聲母（零聲母可省略{dialect === 'hailu' ? '，海陸含 zh / ch / sh / rh' : ''}）
+                  1. 聲母（零聲母可省略
+                  {dialect === 'sixian'
+                    ? '，四縣含 j / q / x'
+                    : dialect === 'zhaoan'
+                      ? '，詔安含特有 bb 與 zh / ch / sh / rh'
+                      : `，${dialectMeta.shortLabel}含 zh / ch / sh / rh`}
+                  ）
                 </div>
                 <div className="grid grid-cols-6 sm:grid-cols-8 gap-1.5">
                   {initialsList.map((sym) => (
@@ -1736,8 +1735,8 @@ export function PracticeTab({
                   <div className="inline-flex gap-1 p-0.5 rounded-lg bg-[#f2ece0]">
                     {(
                       [
-                        ['open', '開尾韻'],
-                        ['nasal', '鼻尾 -m/-n/-ng'],
+                        ['open', dialect === 'zhaoan' ? '開尾韻（含 ee/oo）' : '開尾韻'],
+                        ['nasal', dialect === 'zhaoan' ? '鼻尾 -m/-n/-ng/-nn' : '鼻尾 -m/-n/-ng'],
                         ['entering', '入聲 -b/-d/-g'],
                       ] as const
                     ).map(([gk, glabel]) => (
@@ -1790,8 +1789,9 @@ export function PracticeTab({
                 <div className="grid grid-cols-2 sm:grid-cols-5 gap-1.5">
                   {toneButtons.map((t) => {
                     const active = typedPinyin
-                      ? (t.mark === '' && !/[ˊˇˋ+]$/.test(typedPinyin)) ||
-                        (t.mark !== '' && typedPinyin.endsWith(t.mark))
+                      ? (t.mark === '' && !/[ˊˇˋ+ˆ^]$/.test(typedPinyin)) ||
+                        (t.mark !== '' &&
+                          (typedPinyin.endsWith(t.mark) || (t.mark === 'ˆ' && typedPinyin.endsWith('^'))))
                       : pTone === t.mark;
                     return (
                       <button
@@ -1800,7 +1800,7 @@ export function PracticeTab({
                         disabled={revealed}
                         onClick={() => {
                           if (typedPinyin.trim()) {
-                            const stripped = typedPinyin.trim().replace(/[ˊˇˋ+]$/, '');
+                            const stripped = typedPinyin.trim().replace(/[ˊˇˋ+ˆ^]$/, '');
                             setTypedPinyin(`${stripped}${t.mark}`);
                           } else {
                             setPTone(t.mark);

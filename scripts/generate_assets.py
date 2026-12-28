@@ -147,40 +147,40 @@ def draw_og_preview() -> Image.Image:
     cw, ch = bb[2] - bb[0], bb[3] - bb[1]
     draw.text((gx - cw // 2 - bb[0], gy - ch // 2 - bb[1] - 10), "客", font=f_big_kai, fill=(18, 40, 61))
 
-    # Hakka Pinyin pill neatly inside bottom of calligraphy tile
+    # Hakka 5-dialect pill neatly inside bottom of calligraphy tile
     f_py = load_font(FONT_BOLD, 24)
-    py_txt = "四縣 hagˋ ・ 海陸 hag"
+    py_txt = "五大腔調・官典審訂"
     pb = draw.textbbox((0, 0), py_txt, font=f_py)
     pw = pb[2] - pb[0]
     ph = pb[3] - pb[1]
-    px0 = gx - pw // 2 - 18
+    px0 = gx - pw // 2 - 20
     py0 = 334
-    draw.rounded_rectangle([px0, py0, px0 + pw + 36, py0 + 44], radius=22, fill=(253, 240, 236), outline=(200, 75, 49), width=2)
+    draw.rounded_rectangle([px0, py0, px0 + pw + 40, py0 + 44], radius=22, fill=(253, 240, 236), outline=(200, 75, 49), width=2)
     draw.text((gx - pw // 2 - pb[0], py0 + (44 - ph) // 2 - pb[1]), py_txt, font=f_py, fill=(200, 75, 49))
 
     # Right panel bottom stats pills
-    f_stat_num = load_font(FONT_BOLD, 34)
+    f_stat_num = load_font(FONT_BOLD, 30)
     f_stat_lbl = load_font(FONT_REG, 20)
     for box, num_txt, lbl_txt, bg_c, num_c, lbl_c in [
         ((792, 424, 944, 548), "200 題", "15 分鐘模擬", (38, 83, 120), (254, 240, 138), (226, 232, 240)),
-        ((960, 424, 1112, 548), "800 題", "四縣・海陸", (45, 106, 79), (255, 255, 255), (209, 250, 229)),
+        ((960, 424, 1112, 548), "2,000 題", "五大腔調", (45, 106, 79), (255, 255, 255), (209, 250, 229)),
     ]:
         draw.rounded_rectangle(list(box), radius=20, fill=bg_c)
         mid_x = (box[0] + box[2]) // 2
         nb = draw.textbbox((0, 0), num_txt, font=f_stat_num)
-        draw.text((mid_x - (nb[2] - nb[0]) // 2 - nb[0], box[1] + 22), num_txt, font=f_stat_num, fill=num_c)
+        draw.text((mid_x - (nb[2] - nb[0]) // 2 - nb[0], box[1] + 24), num_txt, font=f_stat_num, fill=num_c)
         lb = draw.textbbox((0, 0), lbl_txt, font=f_stat_lbl)
         draw.text((mid_x - (lb[2] - lb[0]) // 2 - lb[0], box[1] + 76), lbl_txt, font=f_stat_lbl, fill=lbl_c)
 
     # Left content block
-    f_badge = load_font(FONT_BOLD, 24)
-    badge_txt = "全國語文競賽・四縣腔・海陸腔"
+    f_badge = load_font(FONT_BOLD, 22)
+    badge_txt = "全國語文競賽・四縣・海陸・大埔・饒平・詔安"
     b_box = draw.textbbox((0, 0), badge_txt, font=f_badge)
     bw = b_box[2] - b_box[0]
     bh = b_box[3] - b_box[1]
     bx0, by0 = 64, 64
-    draw.rounded_rectangle([bx0, by0, bx0 + bw + 56, by0 + 48], radius=24, fill=(253, 240, 236), outline=(200, 75, 49), width=2)
-    draw.text((bx0 + 28 - b_box[0], by0 + (48 - bh) // 2 - b_box[1]), badge_txt, font=f_badge, fill=(200, 75, 49))
+    draw.rounded_rectangle([bx0, by0, bx0 + bw + 48, by0 + 48], radius=24, fill=(253, 240, 236), outline=(200, 75, 49), width=2)
+    draw.text((bx0 + 24 - b_box[0], by0 + (48 - bh) // 2 - b_box[1]), badge_txt, font=f_badge, fill=(200, 75, 49))
 
     f_title = load_font(FONT_BOLD, 62)
     draw.text((64, 138), "臺灣客語字音字形", font=f_title, fill=(18, 40, 61))
@@ -192,7 +192,7 @@ def draw_og_preview() -> Image.Image:
     chips = [
         ("客語拼音調型鍵盤", (27, 59, 90)),
         ("九宮格盲寫自評", (200, 75, 49)),
-        ("80 組雙胞胎對決", (45, 106, 79)),
+        ("200 組雙胞胎對決", (45, 106, 79)),
         ("直書紙本卷列印", (180, 83, 9)),
     ]
     f_chip = load_font(FONT_BOLD, 23)
