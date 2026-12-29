@@ -36,7 +36,7 @@ export function SiteFooter({ onNavigate, totalQuestions }: SiteFooterProps) {
                 臺灣客語字音字形訓練平台（國小・國中語文競賽）
               </strong>
               <span className="block text-sm text-slate-700 mt-1 leading-relaxed">
-                專為全國語文競賽臺灣客語字音字形選手與指導老師打造，內建四縣・海陸・大埔・饒平・詔安五大腔調 {totalQuestions.toLocaleString('zh-TW')} 題審訂題庫與官典真人發音
+                專為全國語文競賽臺灣客語字音字形選手與指導老師打造，內建四縣・海陸・大埔・饒平・詔安五大腔調 {totalQuestions.toLocaleString('zh-TW')} 題自編練習題（取材自教育部辭典）與官典真人發音
               </span>
             </div>
           </div>
@@ -48,10 +48,17 @@ export function SiteFooter({ onNavigate, totalQuestions }: SiteFooterProps) {
                 📖
               </span>
               <div className="text-sm">
-                <strong className="block text-[#1b3b5a]">教育部《臺灣客語辭典》準繩</strong>
+                <strong className="block text-[#1b3b5a]">題目取材自教育部《臺灣客語辭典》</strong>
                 <span className="text-slate-600 text-xs">
-                  詞目、音讀與原始發音依 CC BY-ND 3.0 TW 標示引用，對齊《臺灣客語拼音方案》
+                  自編練習題，不是歷屆試題；詞目、音讀與原始發音依 CC BY-ND 3.0 TW 標示引用
                 </span>
+                <button
+                  type="button"
+                  onClick={() => onNavigate('bank')}
+                  className="block mt-1 p-0 bg-transparent border-0 text-xs font-bold text-[#c84b31] underline underline-offset-2 cursor-pointer"
+                >
+                  題目怎麼來的？
+                </button>
               </div>
             </li>
             <li className="flex items-start gap-2.5">

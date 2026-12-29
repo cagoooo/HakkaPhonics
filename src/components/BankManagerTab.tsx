@@ -5,6 +5,7 @@ import { DIALECT_META } from '../lib/hakkaPinyin';
 import { QUESTION_CATEGORIES } from '../lib/category';
 import { exportQuestionsToCsv, parseCsvToQuestions } from '../lib/csv';
 import { AudioPlayButton } from './AudioPlayButton';
+import { QuestionSourceNote } from './QuestionSourceNote';
 
 interface BankManagerTabProps {
   dialect: HakkaDialect;
@@ -127,6 +128,8 @@ export function BankManagerTab({
 
   return (
     <div className="space-y-6">
+      <QuestionSourceNote builtinCount={builtinQuestions.length} />
+
       {/* 新增自訂題目＋CSV 匯入匯出 */}
       <div className="paper-card p-5 space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-2">
@@ -135,7 +138,7 @@ export function BankManagerTab({
               🗂️ 題庫管理（目前顯示：{dialectMeta.icon} {dialectMeta.label} 共 {combined.length} 題）
             </h2>
             <p className="text-xs text-slate-500 mt-0.5">
-              可即時搜尋內建教育部審訂題庫並試聽官典發音，也可自行新增本機校本補充題或匯入／匯出 CSV
+              可即時搜尋內建的自編練習題（取材自教育部辭典）並試聽官典發音，也可自行新增本機校本補充題或匯入／匯出 CSV
             </p>
           </div>
           <div className="flex flex-wrap gap-2">

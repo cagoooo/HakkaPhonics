@@ -234,7 +234,7 @@ export default function App() {
                   臺灣客語字音字形訓練平台（國小・國中語文競賽）
                 </h1>
                 <p className="text-xs sm:text-sm lg:text-base text-slate-200 mt-0.5">
-                  全國賽五大腔調（四縣・海陸・大埔・饒平・詔安）{allQuestions.length.toLocaleString('zh-TW')} 題官典審訂題庫｜15 分鐘模擬・拼音鍵盤・盲寫・紙本卷
+                  全國賽五大腔調（四縣・海陸・大埔・饒平・詔安）{allQuestions.length.toLocaleString('zh-TW')} 題自編練習題（取材自教育部辭典）｜15 分鐘模擬・拼音鍵盤・盲寫・紙本卷
                 </p>
               </div>
             </div>

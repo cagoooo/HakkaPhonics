@@ -135,7 +135,7 @@ export const PRACTICE_SITES: ExternalResource[] = [
     title: '姊妹站：國語字音字形訓練平台（國小・國中語文競賽）',
     org: '桃園市龍潭區石門國民小學 阿凱老師',
     url: 'https://cagoooo.github.io/Phonics/',
-    description: '同班或同校兼練國語字音字形的選手，可直接前往國語版刷 1,196 題審訂題庫與 10 分鐘模擬考',
+    description: '同班或同校兼練國語字音字形的選手，可直接前往國語版刷 1,196 題題庫與 10 分鐘模擬考',
     tags: ['國語版', '姊妹站', '阿凱老師'],
     badge: '同系列站',
   },

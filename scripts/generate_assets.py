@@ -149,7 +149,7 @@ def draw_og_preview() -> Image.Image:
 
     # Hakka 5-dialect pill neatly inside bottom of calligraphy tile
     f_py = load_font(FONT_BOLD, 24)
-    py_txt = "五大腔調・官典審訂"
+    py_txt = "五大腔調・自編練習"
     pb = draw.textbbox((0, 0), py_txt, font=f_py)
     pw = pb[2] - pb[0]
     ph = pb[3] - pb[1]
@@ -187,7 +187,7 @@ def draw_og_preview() -> Image.Image:
     draw.text((64, 218), "國小・國中訓練平台", font=f_title, fill=(27, 59, 90))
 
     f_sub = load_font(FONT_REG, 27)
-    draw.text((64, 314), "對齊教育部《臺灣客語辭典》＋真人發音・拼音鍵盤", font=f_sub, fill=(71, 85, 105))
+    draw.text((64, 314), "取自教育部《臺灣客語辭典》＋真人發音・拼音鍵盤", font=f_sub, fill=(71, 85, 105))
 
     chips = [
         ("客語拼音調型鍵盤", (27, 59, 90)),
