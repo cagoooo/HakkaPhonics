@@ -103,7 +103,7 @@ export function DialectLevelSwitcher({
               })}
             </div>
           </div>
-          <span className="text-[11px] font-extrabold px-2.5 py-1 rounded-full bg-[#eaf5ef] text-[#2d6a4f] border border-[#b7e4c7] whitespace-nowrap">
+          <span className="hidden sm:inline-flex text-[11px] font-extrabold px-2.5 py-1 rounded-full bg-[#eaf5ef] text-[#2d6a4f] border border-[#b7e4c7] whitespace-nowrap">
             ✅ 全國賽五大腔調全收錄
           </span>
         </div>

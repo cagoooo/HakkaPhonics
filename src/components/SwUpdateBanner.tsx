@@ -7,7 +7,7 @@ const ACK_KEY = 'hakka_phonics_sw_ack_ver';
 const DISMISS_KEY = 'hakka_phonics_sw_dismiss_ver';
 const LAST_SEEN_KEY = 'hakka_phonics_last_seen_build';
 const PAGE_BUILD_VERSION = typeof __BUILD_VERSION__ !== 'undefined' ? __BUILD_VERSION__ : '1.0.0-localdev';
-const WHATS_NEW = '全面擴充大埔、饒平、詔安三腔，湊齊全國語文競賽五大腔調 2,000 題審訂題庫、200 組雙胞胎對決與五大腔調動態拼音鍵盤！';
+const WHATS_NEW = '優化首頁英雄區 12 欄對稱 RWD 佈局與 2×2 實戰行動卡、改善平板與手機閱讀比例與 KPI 卡片層次';
 
 function getWorkerVersion(worker: ServiceWorker): Promise<string | null> {
   return new Promise((resolve) => {

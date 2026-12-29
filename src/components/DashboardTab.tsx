@@ -38,70 +38,110 @@ export function DashboardTab({
 
   return (
     <div className="space-y-6">
-      {/* 頂部英雄激勵卡 */}
+      {/* 頂部英雄激勵卡（12 欄對稱 RWD：左 7 欄文案＋右 5 欄 2×2 快速入口） */}
       <section
-        className="rounded-3xl p-5 sm:p-7 lg:p-9 text-white relative overflow-hidden shadow-lg"
+        className="rounded-3xl p-5 sm:p-7 lg:p-8 xl:p-9 text-white relative overflow-hidden shadow-lg border border-white/10"
         style={{
-          background: 'linear-gradient(135deg, #12283d 0%, #1b3b5a 58%, #265378 100%)',
+          background: 'linear-gradient(135deg, #102438 0%, #1b3b5a 56%, #244f75 100%)',
         }}
       >
-        <div className="relative z-10 flex flex-col xl:flex-row xl:items-center justify-between gap-6">
-          <div className="space-y-3 max-w-3xl">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -right-24 -top-24 w-72 h-72 rounded-full opacity-25"
+          style={{ background: 'radial-gradient(circle, #f59e0b 0%, transparent 70%)' }}
+        />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -left-20 -bottom-28 w-72 h-72 rounded-full opacity-20"
+          style={{ background: 'radial-gradient(circle, #34d399 0%, transparent 70%)' }}
+        />
+
+        <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center">
+          {/* 左側：狀態標籤＋主標題＋簡明說明 */}
+          <div className="lg:col-span-7 space-y-3.5 min-w-0">
             <div className="flex flex-wrap items-center gap-2">
-              <div className="inline-flex flex-wrap items-center gap-x-2 gap-y-1 px-3.5 py-1.5 rounded-full bg-white/15 text-amber-200 text-xs lg:text-sm font-bold">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/12 border border-white/15 text-amber-200 text-xs sm:text-sm font-bold">
                 <span className="whitespace-nowrap">
-                  {stats.rank.badge} 目前稱號：{stats.rank.title}
+                  {stats.rank.badge} {stats.rank.title}
                 </span>
                 {stats.rank.nextTitle && (
-                  <span className="opacity-85 whitespace-nowrap">
-                    · 距「{stats.rank.nextTitle}」進度 {progressToNext}%
-                  </span>
+                  <>
+                    <span className="text-white/35" aria-hidden="true">
+                      |
+                    </span>
+                    <span className="text-amber-100/90 whitespace-nowrap">
+                      距「{stats.rank.nextTitle}」{progressToNext}%
+                    </span>
+                  </>
                 )}
               </div>
-              <span className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-[#2d6a4f] text-white text-xs lg:text-sm font-bold whitespace-nowrap">
+              <span
+                className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full text-white text-xs sm:text-sm font-bold whitespace-nowrap shadow-xs border border-white/20"
+                style={{ backgroundColor: dialectMeta.accentColor }}
+              >
                 {dialectMeta.icon} {dialectMeta.label}
               </span>
-              <span className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-[#c84b31]/90 text-white text-xs lg:text-sm font-bold whitespace-nowrap">
+              <span className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-[#c84b31] text-white text-xs sm:text-sm font-bold whitespace-nowrap shadow-xs">
                 {levelMeta.icon} {levelMeta.label}
               </span>
             </div>
-            <h2 className="text-xl sm:text-2xl lg:text-3xl font-extrabold tracking-tight leading-snug">
+
+            <h2 className="text-2xl sm:text-3xl xl:text-[2.05rem] font-extrabold tracking-tight leading-[1.28] text-white">
               每天穩穩練 15 分鐘，把客語聲調、入聲尾與正字刻進手感裡！
             </h2>
-            <p className="text-sm lg:text-base text-slate-200 leading-relaxed">
-              全國語文競賽臺灣客語字音字形要在 <strong>15 分鐘寫完 200 字</strong>（每分鐘約 {TARGET_SPEED_QPM} 題、每字 0.5 分），全站題庫對齊中華民國教育部《臺灣客語辭典》並附官典真人發音，陪你一路衝到得獎～
+
+            <p className="text-sm sm:text-base text-slate-200/90 leading-relaxed max-w-2xl m-0">
+              全國賽臺灣客語字音字形須在 <strong className="text-white font-extrabold">15 分鐘寫完 200 字</strong>（每分鐘約 {TARGET_SPEED_QPM} 題、每字 0.5 分），全站對齊教育部《臺灣客語辭典》並附原音發音，陪你一路練到手感滿分
             </p>
           </div>
 
-          <div className="flex flex-wrap gap-3 shrink-0">
+          {/* 右側：2×2 結構化行動方格（主次分明、不擠壓左側文案） */}
+          <div className="lg:col-span-5 grid grid-cols-2 gap-2.5 sm:gap-3">
             <button
               type="button"
               onClick={() => onStartQuick()}
-              className="neo-press px-6 py-3.5 lg:px-7 lg:py-4 rounded-2xl bg-[#c84b31] hover:bg-[#b53e25] text-white font-bold text-sm lg:text-base shadow-md inline-flex items-center gap-2 cursor-pointer"
+              className="neo-press group p-3.5 sm:p-4 rounded-2xl bg-[#c84b31] hover:bg-[#b53e25] text-white text-left shadow-md hover:-translate-y-0.5 transition flex flex-col justify-between gap-2 min-h-[82px] sm:min-h-[92px] cursor-pointer"
             >
-              🎯 立刻刷題
-              <ArrowRight className="w-5 h-5" />
+              <div className="flex items-center justify-between gap-2">
+                <span className="text-sm sm:text-base font-extrabold leading-tight">🎯 立刻刷題</span>
+                <ArrowRight className="w-4 h-4 sm:w-5 sm:h-5 shrink-0 transition-transform group-hover:translate-x-0.5" />
+              </div>
+              <span className="text-[11px] sm:text-xs text-white/85 font-semibold leading-snug">
+                自選題數與考點
+              </span>
             </button>
+
             <button
               type="button"
               onClick={onStartMock200}
-              className="neo-press px-6 py-3.5 lg:px-7 lg:py-4 rounded-2xl bg-white/15 hover:bg-white/25 border border-white/30 text-white font-bold text-sm lg:text-base inline-flex items-center gap-2 cursor-pointer"
+              className="neo-press p-3.5 sm:p-4 rounded-2xl bg-white/14 hover:bg-white/22 border border-white/25 text-white text-left hover:-translate-y-0.5 transition flex flex-col justify-between gap-2 min-h-[82px] sm:min-h-[92px] cursor-pointer"
             >
-              🏆 15 分鐘 200 題模擬
+              <span className="text-sm sm:text-base font-extrabold leading-tight">🏆 200 題模擬</span>
+              <span className="text-[11px] sm:text-xs text-slate-200 font-semibold leading-snug">
+                15 分鐘全真計時
+              </span>
             </button>
+
             <button
               type="button"
               onClick={onStartToneTwin}
-              className="neo-press px-5 py-3.5 lg:px-6 lg:py-4 rounded-2xl bg-teal-600/90 hover:bg-teal-600 text-white font-bold text-sm lg:text-base inline-flex items-center gap-2 cursor-pointer"
+              className="neo-press p-3.5 sm:p-4 rounded-2xl bg-teal-950/45 hover:bg-teal-900/60 border border-teal-300/30 text-white text-left hover:-translate-y-0.5 transition flex flex-col justify-between gap-2 min-h-[82px] sm:min-h-[92px] cursor-pointer"
             >
-              🎵 聲調入聲 PK
+              <span className="text-sm sm:text-base font-extrabold leading-tight">🎵 聲調入聲 PK</span>
+              <span className="text-[11px] sm:text-xs text-teal-100/90 font-semibold leading-snug">
+                同字異讀・入聲尾
+              </span>
             </button>
+
             <button
               type="button"
               onClick={onStartShapeTwin}
-              className="neo-press px-5 py-3.5 lg:px-6 lg:py-4 rounded-2xl bg-amber-600/90 hover:bg-amber-600 text-white font-bold text-sm lg:text-base inline-flex items-center gap-2 cursor-pointer"
+              className="neo-press p-3.5 sm:p-4 rounded-2xl bg-amber-950/40 hover:bg-amber-900/55 border border-amber-300/30 text-white text-left hover:-translate-y-0.5 transition flex flex-col justify-between gap-2 min-h-[82px] sm:min-h-[92px] cursor-pointer"
             >
-              🧩 客語本字 PK
+              <span className="text-sm sm:text-base font-extrabold leading-tight">🧩 客語本字 PK</span>
+              <span className="text-[11px] sm:text-xs text-amber-100/90 font-semibold leading-snug">
+                同音正字・形近辨析
+              </span>
             </button>
           </div>
         </div>
@@ -132,86 +172,120 @@ export function DashboardTab({
       )}
 
       {/* 四張努力度 KPI 卡 */}
-      <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5">
-        <div className="paper-card p-4 sm:p-5">
-          <div className="flex items-center justify-between text-xs font-bold text-slate-500">
-            <span>連續努力天數</span>
-            <Flame className="w-5 h-5 text-[#c84b31]" />
+      <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 lg:gap-5">
+        <div className="paper-card p-4 sm:p-5 flex flex-col justify-between">
+          <div>
+            <div className="flex items-center justify-between gap-2 text-xs font-bold text-slate-500">
+              <span>連續努力天數</span>
+              <span className="w-8 h-8 rounded-xl bg-[#fdf0ec] text-[#c84b31] flex items-center justify-center shrink-0">
+                <Flame className="w-4 h-4" />
+              </span>
+            </div>
+            <div className="mt-2 flex items-baseline gap-1.5">
+              <span className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#1b3b5a] tabular-nums">
+                {stats.streakDays}
+              </span>
+              <span className="text-xs font-bold text-slate-500">天</span>
+            </div>
           </div>
-          <div className="mt-2 flex items-baseline gap-1.5">
-            <span className="text-3xl lg:text-4xl font-extrabold text-[#1b3b5a]">{stats.streakDays}</span>
-            <span className="text-xs font-bold text-slate-500">天</span>
+          <div>
+            <div className="mt-3 flex items-center gap-1.5" aria-label="近 7 天練習紀錄">
+              {stats.weekActiveDays.map((active, i) => (
+                <span
+                  key={i}
+                  className={`h-2.5 flex-1 rounded-full ${active ? 'bg-[#2d6a4f]' : 'bg-[#e8e0cf]'}`}
+                  title={active ? '當天有練習' : '尚未練習'}
+                />
+              ))}
+            </div>
+            <div className="text-[11px] text-slate-500 mt-1.5">近 7 天打卡燈號（右為今天）</div>
           </div>
-          <div className="mt-3 flex items-center gap-1.5" aria-label="近 7 天練習紀錄">
-            {stats.weekActiveDays.map((active, i) => (
+        </div>
+
+        <div className="paper-card p-4 sm:p-5 flex flex-col justify-between">
+          <div>
+            <div className="flex items-center justify-between gap-2 text-xs font-bold text-slate-500">
+              <span>{dialectMeta.shortLabel}累計完成題數</span>
+              <span className="w-8 h-8 rounded-xl bg-blue-50 text-[#1b3b5a] flex items-center justify-center shrink-0">
+                <BookOpenCheck className="w-4 h-4" />
+              </span>
+            </div>
+            <div className="mt-2 flex items-baseline gap-1.5">
+              <span className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#1b3b5a] tabular-nums">
+                {stats.totalQuestions}
+              </span>
+              <span className="text-xs font-bold text-slate-500">題</span>
+            </div>
+          </div>
+          <div>
+            <div className="mt-2.5 flex flex-wrap gap-1.5 text-[11px] font-semibold">
+              <span className="px-2 py-0.5 rounded-full bg-blue-50 text-[#1b3b5a]">
+                標音 {stats.totalSoundQuestions}
+              </span>
+              <span className="px-2 py-0.5 rounded-full bg-amber-50 text-amber-800">
+                漢字 {stats.totalShapeQuestions}
+              </span>
+            </div>
+            <div className="text-[11px] text-slate-500 mt-1.5">累計練習 {stats.practiceCount} 回</div>
+          </div>
+        </div>
+
+        <div className="paper-card p-4 sm:p-5 flex flex-col justify-between">
+          <div>
+            <div className="flex items-center justify-between gap-2 text-xs font-bold text-slate-500">
+              <span>平均作答速度</span>
               <span
-                key={i}
-                className={`h-2.5 flex-1 rounded-full ${active ? 'bg-[#2d6a4f]' : 'bg-[#e8e0cf]'}`}
-                title={active ? '當天有練習' : '尚未練習'}
+                className={`w-8 h-8 rounded-xl flex items-center justify-center shrink-0 ${
+                  speedReached ? 'bg-[#eaf5ef] text-[#2d6a4f]' : 'bg-amber-50 text-amber-600'
+                }`}
+              >
+                <Gauge className="w-4 h-4" />
+              </span>
+            </div>
+            <div className="mt-2 flex items-baseline gap-1.5">
+              <span
+                className={`text-2xl sm:text-3xl lg:text-4xl font-extrabold tabular-nums ${
+                  speedReached ? 'text-[#2d6a4f]' : 'text-[#1b3b5a]'
+                }`}
+              >
+                {stats.avgSpeedQpm}
+              </span>
+              <span className="text-xs font-bold text-slate-500">題／分</span>
+            </div>
+          </div>
+          <div>
+            <div className="mt-2 text-xs font-bold">
+              {stats.practiceCount === 0 ? (
+                <span className="text-slate-500">目標：{TARGET_SPEED_QPM} 題／分</span>
+              ) : speedReached ? (
+                <span className="text-[#2d6a4f]">✅ 已達全國賽 15 分鐘節奏！</span>
+              ) : (
+                <span className="text-amber-700">距 {TARGET_SPEED_QPM} 題／分還差 {speedGap} 題</span>
+              )}
+            </div>
+            <div className="w-full h-2 rounded-full bg-[#efe8da] mt-2 overflow-hidden">
+              <div
+                className={`h-full rounded-full ${speedReached ? 'bg-[#2d6a4f]' : 'bg-amber-500'}`}
+                style={{ width: `${Math.min(100, (stats.avgSpeedQpm / TARGET_SPEED_QPM) * 100)}%` }}
               />
-            ))}
-          </div>
-          <div className="text-[11px] text-slate-500 mt-1.5">近 7 天打卡燈號（右為今天）</div>
-        </div>
-
-        <div className="paper-card p-4 sm:p-5">
-          <div className="flex items-center justify-between text-xs font-bold text-slate-500">
-            <span>{dialectMeta.shortLabel}累計完成題數</span>
-            <BookOpenCheck className="w-4 h-4 text-[#1b3b5a]" />
-          </div>
-          <div className="mt-2 flex items-baseline gap-1.5">
-            <span className="text-3xl lg:text-4xl font-extrabold text-[#1b3b5a]">{stats.totalQuestions}</span>
-            <span className="text-xs font-bold text-slate-500">題</span>
-          </div>
-          <div className="mt-2.5 flex flex-wrap gap-1.5 text-[11px] font-semibold">
-            <span className="px-2 py-0.5 rounded-full bg-blue-50 text-[#1b3b5a]">
-              標音 {stats.totalSoundQuestions}
-            </span>
-            <span className="px-2 py-0.5 rounded-full bg-amber-50 text-amber-800">
-              漢字 {stats.totalShapeQuestions}
-            </span>
-          </div>
-          <div className="text-[11px] text-slate-500 mt-1">累計練習 {stats.practiceCount} 回</div>
-        </div>
-
-        <div className="paper-card p-4 sm:p-5">
-          <div className="flex items-center justify-between text-xs font-bold text-slate-500">
-            <span>平均作答速度</span>
-            <Gauge className={`w-4 h-4 ${speedReached ? 'text-[#2d6a4f]' : 'text-amber-600'}`} />
-          </div>
-          <div className="mt-2 flex items-baseline gap-1.5">
-            <span
-              className={`text-3xl lg:text-4xl font-extrabold ${speedReached ? 'text-[#2d6a4f]' : 'text-[#1b3b5a]'}`}
-            >
-              {stats.avgSpeedQpm}
-            </span>
-            <span className="text-xs font-bold text-slate-500">題／分</span>
-          </div>
-          <div className="mt-2 text-xs font-bold">
-            {stats.practiceCount === 0 ? (
-              <span className="text-slate-400">目標：{TARGET_SPEED_QPM} 題／分</span>
-            ) : speedReached ? (
-              <span className="text-[#2d6a4f]">✅ 已達全國賽 15 分鐘節奏！</span>
-            ) : (
-              <span className="text-amber-700">距 {TARGET_SPEED_QPM} 題／分還差 {speedGap} 題</span>
-            )}
-          </div>
-          <div className="w-full h-2 rounded-full bg-[#efe8da] mt-2 overflow-hidden">
-            <div
-              className={`h-full rounded-full ${speedReached ? 'bg-[#2d6a4f]' : 'bg-amber-500'}`}
-              style={{ width: `${Math.min(100, (stats.avgSpeedQpm / TARGET_SPEED_QPM) * 100)}%` }}
-            />
+            </div>
           </div>
         </div>
 
-        <div className="paper-card p-4 sm:p-5">
-          <div className="flex items-center justify-between text-xs font-bold text-slate-500">
-            <span>平均得分 & 錯字庫</span>
-            <Target className="w-4 h-4 text-[#2d6a4f]" />
-          </div>
-          <div className="mt-2 flex items-baseline gap-1.5">
-            <span className="text-3xl lg:text-4xl font-extrabold text-[#1b3b5a]">{stats.avgScore}</span>
-            <span className="text-xs font-bold text-slate-500">/ 100 分</span>
+        <div className="paper-card p-4 sm:p-5 flex flex-col justify-between">
+          <div>
+            <div className="flex items-center justify-between gap-2 text-xs font-bold text-slate-500">
+              <span>平均得分 & 錯字庫</span>
+              <span className="w-8 h-8 rounded-xl bg-[#eaf5ef] text-[#2d6a4f] flex items-center justify-center shrink-0">
+                <Target className="w-4 h-4" />
+              </span>
+            </div>
+            <div className="mt-2 flex items-baseline gap-1.5">
+              <span className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#1b3b5a] tabular-nums">
+                {stats.avgScore}
+              </span>
+              <span className="text-xs font-bold text-slate-500">/ 100 分</span>
+            </div>
           </div>
           <div className="mt-2.5 flex flex-wrap gap-1.5 text-[11px] font-bold">
             <span className="px-2 py-0.5 rounded-full bg-[#fdf0ec] text-[#c84b31]">
