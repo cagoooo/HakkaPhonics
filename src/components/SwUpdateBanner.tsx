@@ -7,7 +7,7 @@ const ACK_KEY = 'hakka_phonics_sw_ack_ver';
 const DISMISS_KEY = 'hakka_phonics_sw_dismiss_ver';
 const LAST_SEEN_KEY = 'hakka_phonics_last_seen_build';
 const PAGE_BUILD_VERSION = typeof __BUILD_VERSION__ !== 'undefined' ? __BUILD_VERSION__ : '1.0.0-localdev';
-const WHATS_NEW = '優化首頁英雄區 12 欄對稱 RWD 佈局與 2×2 實戰行動卡、改善平板與手機閱讀比例與 KPI 卡片層次';
+const WHATS_NEW = '台語版上線了！頁尾和資源頁都有入口，也修好「筆順」按鈕，現在會直接開到那個字';
 
 function getWorkerVersion(worker: ServiceWorker): Promise<string | null> {
   return new Promise((resolve) => {
